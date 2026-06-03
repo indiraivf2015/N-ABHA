@@ -1,0 +1,10 @@
+import fs from "fs";
+const p = process.argv[2];
+let s = fs.readFileSync(p, "utf8");
+s = s.replace(/<\/motion\.motion\.motion\.motion\.div>/g, "</motion.div>");
+s = s.replace(/<\/motion\.motion\.motion\.div>/g, "</motion.div>");
+s = s.replace(/<\/motion\.motion\.motion\.div>/g, "</motion.div>");
+s = s.replace(/<\/motion\.motion\.div>/g, "</motion.div>");
+s = s.replace(/<\/motion\.motion\.div>/g, "</motion.div>");
+s = s.replace(/<\/motion\.div>/g, "</motion.div>");
+fs.writeFileSync(p, s);

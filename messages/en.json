@@ -1,0 +1,660 @@
+{
+  "nav": {
+    "skipToMain": "Skip to main content",
+    "phone": "+91 98310 95626",
+    "available": "⏰ Available 7 days",
+    "switchLanguageAria": "Switch language",
+    "currentLanguageShort": "EN",
+    "otherLanguageShort": "বাং",
+    "nabh": "🏆 NABH Accredited",
+    "centersTagline": "2 Centres · Kolkata",
+    "findNearest": "Find Nearest →",
+    "brandName": "Abha Surgy",
+    "brandTagline": "Kolkata · Est. 1995",
+    "brandAriaHome": "Abha Surgy Centre Home",
+    "links": {
+      "treatments": "Treatments",
+      "process": "Our Process",
+      "doctors": "Doctors",
+      "successRates": "Success Rates",
+      "costCalculator": "Cost Calculator",
+      "stories": "Stories",
+      "faq": "FAQ",
+      "blog": "Blog",
+      "about": "About",
+      "contact": "Contact"
+    },
+    "quickExit": "🔒 Quick Exit",
+    "exitPrivacy": "Exit Privacy",
+    "quickExitTitle": "Quick Exit — hide this page",
+    "togglePrivacyAria": "Toggle privacy mode",
+    "toggleNightAria": "Toggle night mode",
+    "toggleMenuAria": "Toggle menu",
+    "mainNavAria": "Main navigation",
+    "bookConsultation": "Book Free Consultation",
+    "more": "More",
+    "moreAria": "More navigation links"
+  },
+  "hero": {
+    "headingPre": "Every Family Begins With",
+    "headingHighlight": "Hope.",
+    "headingPost": "Yours Begins Here.",
+    "bodyIntro": "Infertility touches 1 in 6 couples in India — quietly, often painfully. For 30 years, the team at Abha Surgy Centre has stood beside more than 3,200 families on that exact journey, turning uncertainty into first ultrasounds, first cries, first birthdays.",
+    "subTextTier1": "Modern fertility science. Honest counselling. Outcomes that lead the country.",
+    "subTextTier2": "Affordable, caring fertility treatment near you. EMI options available from ₹5,000/month.",
+    "bookCta": "Book Free Consultation",
+    "whatsAppCta": "WhatsApp Us",
+    "stats": {
+      "pregnancies": { "number": "3,200+", "label": "Successful Pregnancies" },
+      "years": { "number": "30+", "label": "Years of Care" },
+      "centres": { "number": "2", "label": "Centres in Kolkata" },
+      "rate": { "number": "68%", "label": "Clinical Pregnancy Rate" }
+    },
+    "overlayHeading": "Every Family Deserves This Joy",
+    "overlaySubheading": "3,200+ families have found their miracle with us"
+  },
+  "trustBar": {
+    "eyebrow": "Trusted, Accredited & Featured In",
+    "items": {
+      "nabh": { "number": "NABH", "label": "Accredited", "sub": "National Accreditation Board for Hospitals & Healthcare" },
+      "toi": { "number": "Times of India", "label": "Featured", "sub": "Editorial coverage" },
+      "abp": { "number": "ABP Live", "label": "Featured", "sub": "Doc Talks — televised expert feature" },
+      "frcog": { "number": "FRCOG, UK", "label": "Royal College", "sub": "Obstetricians & Gynaecologists standards" },
+      "indira": { "number": "Indira IVF", "label": "Family", "sub": "Part of the Indira IVF family" }
+    }
+  },
+  "intent": {
+    "eyebrow": "Are You in the Right Place?",
+    "heading": "Wherever You Are in Your Journey, We're Here",
+    "cards": {
+      "start": {
+        "title": "Just Starting Out",
+        "copy": "Trying for 6–12 months? Learn when to seek help and what your first steps look like. No overwhelm, just clarity.",
+        "cta": "Learn Your Options"
+      },
+      "tried": {
+        "title": "Previously Tried",
+        "copy": "Had a failed cycle or two? You haven't run out of options. Let's review what happened and plan smarter.",
+        "cta": "Get a Second Opinion"
+      },
+      "ready": {
+        "title": "Ready to Begin",
+        "copy": "Done researching, ready to act? Book your free consultation and meet your specialist this week.",
+        "cta": "Book This Week"
+      }
+    }
+  },
+  "treatments": {
+    "eyebrow": "Our Treatments",
+    "heading": "Personalised Fertility Treatments for Every Journey",
+    "subheading": "No bundled packages, no upsells — only what your tests and history call for.",
+    "learnMore": "Learn more",
+    "carouselAria": "Treatments — swipe to browse",
+    "items": {
+      "ivf": { "name": "IVF — from ₹1.4L", "desc": "In vitro fertilisation with transparent, itemised pricing — no bundled packages." },
+      "iuiIcsi": { "name": "IUI & ICSI — from ₹18K", "desc": "Intrauterine insemination and intracytoplasmic sperm injection for tailored fertility needs." },
+      "freezing": { "name": "Egg & Embryo Freezing — from ₹85K", "desc": "Preserve eggs or embryos for future family planning with on-site embryology." },
+      "pcos": { "name": "PCOD / PCOS Care — Consult ₹900", "desc": "Specialist-led care for polycystic ovary syndrome and related fertility challenges." },
+      "testing": { "name": "Fertility Testing — reports in 48 hrs", "desc": "Comprehensive diagnostics under one roof with results in 48 hours." },
+      "menopause": { "name": "Menopause Care", "desc": "Menopausal support and gynaecological care from our senior consultants." }
+    }
+  },
+  "journey": {
+    "eyebrow": "Step by Step",
+    "heading": "Your Complete IVF Journey — Demystified",
+    "subheading": "The unknown is what creates anxiety. Here's exactly what happens, at every stage.",
+    "stepLabel": "Step {n}",
+    "steps": {
+      "consult": { "title": "Free Consultation", "time": "Day 1–7", "desc": "No pressure, no commitment. A specialist listens to your complete history. Most patients tell us they felt relieved the moment they sat down." },
+      "diagnosis": { "title": "Complete Diagnosis", "time": "Week 1–2", "desc": "Blood tests, ultrasound, semen analysis. Knowledge is the antidote to anxiety. Results explained in plain language within a week." },
+      "plan": { "title": "Personalised Treatment Plan", "time": "Week 2", "desc": "No standard protocols. Your plan is built specifically around your diagnosis, age, history, and goals." },
+      "stim": { "title": "Ovarian Stimulation", "time": "Days 1–14 of cycle", "desc": "Daily hormone injections stimulate multiple eggs. Regular monitoring lets us adjust in real time. Our nursing team is reachable day and night." },
+      "retrieval": { "title": "Egg Retrieval & Fertilisation", "time": "Day 14–17", "desc": "Under light sedation, 20–30 min. Painless. Home same day. Embryos monitored via time-lapse imaging in our labs." },
+      "transfer": { "title": "Embryo Transfer", "time": "Day 20–22", "desc": "15 minutes, painless, no anaesthesia. One or two carefully selected embryos transferred. Extra embryos frozen for future use." },
+      "wait": { "title": "The Two-Week Wait ⚠️", "time": "Days 22–36", "desc": "The hardest two weeks — we know. Be gentle with yourself. Rest, do what you love. Our support line is always open. Whatever the result, we're here." }
+    }
+  },
+  "why": {
+    "eyebrow": "Why Abha Surgy",
+    "heading": "Why Families Across Bengal Choose Abha",
+    "differentiators": {
+      "experience": { "title": "30 Years of Reproductive Medicine", "desc": "Family-led practice since 1995; pioneered IVF in Eastern India in 2005. The doctor you meet on day one stays with you on day three hundred." },
+      "royal": { "title": "Royal College Standards", "desc": "FRCOG-led clinical governance; medicine held to the standards of the Royal College of Obstetricians & Gynaecologists, UK." },
+      "bangladesh": { "title": "Bangladesh Care Corridor", "desc": "Dedicated cross-border support: visa letters, station pick-up, and consultations in Bangla for patients travelling from Bangladesh." },
+      "transparent": { "title": "No Packages, No Upsells", "desc": "Your consultant recommends only what your tests and history call for. Transparent, itemised pricing." },
+      "onsite": { "title": "Everything On-Site", "desc": "Diagnostics, embryology lab, and counselling under one roof; fertility test reports in 48 hours." }
+    },
+    "awardsHeading": "🏆 Awards & Accolades",
+    "awards": {
+      "nabh": { "title": "NABH Accredited", "desc": "National Accreditation Board for Hospitals & Healthcare" },
+      "frcog": { "title": "FRCOG, UK", "desc": "Royal College of Obstetricians & Gynaecologists" },
+      "toi": { "title": "Featured: Times of India", "desc": "Editorial coverage" },
+      "abp": { "title": "Featured: ABP Live · Doc Talks", "desc": "Televised expert feature" },
+      "established": { "title": "30 Years Established", "desc": "Trusted Kolkata practice since 1995" }
+    },
+    "trustNumber": "3,200+",
+    "trustLabel": "Families trust Abha Surgy",
+    "ratingValue": "4.9/5",
+    "ratingNote": "from verified Google reviews"
+  },
+  "stats": {
+    "items": {
+      "pregnancies": { "label": "Successful Pregnancies", "sub": "Little miracles since 1995" },
+      "years": { "label": "Years of Care", "sub": "Family-led since 1995" },
+      "centres": { "label": "Centres in Kolkata", "sub": "Gariahat & Behala" },
+      "rate": { "label": "Clinical Pregnancy Rate" }
+    }
+  },
+  "leadership": {
+    "eyebrow": "Our Leadership",
+    "heading": "The Family Behind Three Decades of Care",
+    "team": {
+      "drBani": {
+        "name": "Dr. Bani Kumar Mitra",
+        "role": "Founder",
+        "bio": "Founder & Chief Consultant. Pioneered IVF in Eastern India in 2005."
+      },
+      "drKonkon": {
+        "name": "Dr. Konkon Das Mitra",
+        "role": "Co-Founder",
+        "bio": "Director, IVF Programme. Among India's earliest clinical embryologists — trained under Arif Bongso, Singapore."
+      }
+    }
+  },
+  "doctors": {
+    "eyebrow": "Meet Our Specialists",
+    "heading": "Five doctors. One family practice.",
+    "bannerAlt": "Abha Surgy Centre team of fertility experts in Kolkata",
+    "bannerHeading": "Five doctors. One family practice.",
+    "bannerSub": "Family-led IVF and gynaecology in Kolkata since 1995",
+    "successLabel": "Success:",
+    "cyclesLabel": "Cycles:",
+    "bookWith": "Book with {name}",
+    "expSuffix": "{exp} • {city}",
+    "altSuffix": "{name} — {specialty} at Abha Surgy Centre, {city}",
+    "list": {
+      "drBani": {
+        "name": "Dr. Bani Kumar Mitra",
+        "specialty": "FRCOG · DNBE · DGO · MBBS",
+        "exp": "35+ years",
+        "rate": "Founder",
+        "cycles": "Chief Consultant",
+        "city": "Kolkata"
+      },
+      "drKonkon": {
+        "name": "Dr. Konkon Das Mitra",
+        "specialty": "M. Embryology · MBBS",
+        "exp": "30+ years",
+        "rate": "Co-Founder",
+        "cycles": "IVF Programme",
+        "city": "Kolkata"
+      },
+      "drRekha": {
+        "name": "Dr. Rekha Maity",
+        "specialty": "MBBS",
+        "exp": "20+ years",
+        "rate": "Senior",
+        "cycles": "Consultant",
+        "city": "Kolkata"
+      },
+      "drSourav": {
+        "name": "Dr. Sourav Bhuin",
+        "specialty": "MS (Obs & Gyn) · MBBS",
+        "exp": "12+ years",
+        "rate": "Consultant",
+        "cycles": "Gynaecology",
+        "city": "Kolkata"
+      },
+      "drNilotpal": {
+        "name": "Dr. Nilotpal Roy",
+        "specialty": "MS (Obs & Gyn) · MBBS",
+        "exp": "20 years",
+        "rate": "Consultant",
+        "cycles": "Obstetrics",
+        "city": "Kolkata"
+      }
+    }
+  },
+  "videos": {
+    "eyebrow": "Real Stories. Real Miracles.",
+    "heading": "Watch Their Journey to Parenthood",
+    "subheading": "Every story is a testament to hope, science, and unwavering care. These families started exactly where you are now.",
+    "items": {
+      "majhi": {
+        "title": "Two Failed Cycles Elsewhere — Our Son Turned One",
+        "couple": "Saswati & Pradip Majhi",
+        "city": "Kolkata",
+        "tag": "IVF · 2024"
+      },
+      "bose": {
+        "title": "One More Try — We Have Two Daughters Now",
+        "couple": "Koyel Bose & Utsav Basu",
+        "city": "Kolkata",
+        "tag": "Twin pregnancy · 2023"
+      },
+      "mitra": {
+        "title": "From Dhaka — Visa, Station Pick-Up, Care in Bangla",
+        "couple": "Suparna & Debayan Mitra",
+        "city": "Dhaka",
+        "tag": "ICSI · 2023"
+      }
+    },
+    "patientStory": "Patient Story",
+    "carouselAria": "Patient success stories — swipe to browse",
+    "prevAria": "Previous testimonial",
+    "nextAria": "Next testimonial",
+    "playStoryAria": "Play story: {title}",
+    "closeAria": "Close video"
+  },
+  "stories": {
+    "bannerAlt": "Happy families who conceived through Abha Surgy Centre",
+    "bannerHeading": "3,200+ Families & Counting",
+    "bannerSub": "Their Dream Became Reality. Yours Can Too.",
+    "filters": {
+      "all": "All",
+      "ivf": "IVF",
+      "icsi": "ICSI",
+      "iui": "IUI",
+      "eggFreezing": "Egg Freezing",
+      "maleFactor": "Male Factor",
+      "after35": "After 35"
+    },
+    "items": {
+      "majhi": {
+        "name": "Saswati & Pradip Majhi",
+        "city": "Kolkata",
+        "quote": "Two failed cycles elsewhere. The third try, here, was different — they explained every protocol before we signed anything. Our son turned one last month.",
+        "tag": "IVF · 2024"
+      },
+      "bose": {
+        "name": "Koyel Bose & Utsav Basu",
+        "city": "Kolkata",
+        "quote": "We'd made peace with never being parents. Dr. Konkon asked us to give it one more try — carefully this time. We have two daughters now.",
+        "tag": "Twin pregnancy · 2023"
+      },
+      "mitra": {
+        "name": "Suparna & Debayan Mitra",
+        "city": "Dhaka",
+        "quote": "Flew in from Dhaka, nervous about everything. They handled the visa letter, picked us up from the station, and spoke to my mother in Bangla.",
+        "tag": "ICSI · 2023 · Dhaka"
+      },
+      "saha": {
+        "name": "Rituparna & Soumen Saha",
+        "city": "Howrah",
+        "quote": "We started with IUI because the team didn't push us to the most expensive option. Conceived in our second cycle — saved months of stress and lakhs of rupees.",
+        "tag": "IUI · 2024"
+      },
+      "ghosh": {
+        "name": "Anushree Ghosh",
+        "city": "Salt Lake",
+        "quote": "I wasn't ready for a baby at 32, but I wanted to protect my future. The egg freezing process was explained clearly, no pressure, no guilt. I felt in control.",
+        "tag": "Egg Freezing · 2024"
+      },
+      "rahman": {
+        "name": "Nazia & Imran Rahman",
+        "city": "Dhaka",
+        "quote": "Three andrologists said it was hopeless because of male factor. ICSI here worked on the first attempt. Our daughter just took her first steps.",
+        "tag": "Male Factor · ICSI · 2024"
+      },
+      "chatterjee": {
+        "name": "Rina & Arnab Chatterjee",
+        "city": "Kolkata",
+        "quote": "At 38, every clinic warned us about our age. Dr. Bani treated me like a person, not a statistic. Pregnant in cycle one — twins arriving this winter.",
+        "tag": "After 35 · IVF · 2024"
+      },
+      "datta": {
+        "name": "Mou & Subhojit Datta",
+        "city": "Durgapur",
+        "quote": "Travelled from Durgapur every fortnight for monitoring. The team coordinated scans locally so we didn't have to come for every step. Baby boy, 7 months old.",
+        "tag": "IVF · 2024"
+      }
+    }
+  },
+  "blog": {
+    "eyebrow": "Learn & Feel Empowered",
+    "heading": "Your IVF Education Hub",
+    "readMore": "Read More",
+    "items": {
+      "types": {
+        "title": "Types of Infertility: Causes, Diagnosis & Treatment",
+        "category": "Patient Education",
+        "time": "12 min read",
+        "excerpt": "Understand primary, secondary, and unexplained infertility — causes, diagnosis tools, and treatment options explained simply."
+      },
+      "tww": {
+        "title": "The Two-Week Wait: How to Cope With the Hardest Part of IVF",
+        "category": "Emotional Health",
+        "time": "6 min read",
+        "excerpt": "Practical coping strategies for the most emotionally challenging two weeks of your fertility journey."
+      },
+      "male": {
+        "title": "Male Factor Infertility: The Truth About What It Means",
+        "category": "Men's Health",
+        "time": "5 min read",
+        "excerpt": "Breaking the stigma around male infertility — what causes it, how it's treated, and why it's nothing to be ashamed of."
+      }
+    }
+  },
+  "myth": {
+    "eyebrow": "Myths vs Facts",
+    "heading": "Let's Clear Up the Biggest IVF Myths",
+    "mythLabel": "Myth",
+    "factLabel": "Fact",
+    "tapHint": "Tap to see the fact →",
+    "items": {
+      "painful": {
+        "myth": "IVF is extremely painful",
+        "fact": "Egg retrieval is under light sedation. Most patients go home the same day and describe it as manageable. The daily injections feel like a small pinch."
+      },
+      "twins": {
+        "myth": "IVF always results in multiple pregnancies/twins",
+        "fact": "Modern IVF uses single embryo transfer (SET) to minimize multiple pregnancy risks while maintaining high success rates."
+      },
+      "male": {
+        "myth": "IVF is only for women — male factor doesn't matter",
+        "fact": "Male factor contributes to 40–50% of all infertility cases. ICSI was specifically designed for male infertility and is highly effective."
+      },
+      "once": {
+        "myth": "If you've failed IVF once, it won't work again",
+        "fact": "Many of our 3,200+ successful pregnancies came after failed cycles elsewhere. Each cycle gives us data to improve the next."
+      },
+      "afford": {
+        "myth": "IVF is unaffordable for most Indian families",
+        "fact": "Abha Surgy Centre offers transparent, itemised pricing with no bundled packages or upsells. Parenthood should be possible for every family."
+      },
+      "age": {
+        "myth": "You're too old for IVF at 38–40",
+        "fact": "Age matters, but isn't a full stop. Many patients in their late 30s and 40s succeed. Donor egg IVF achieves high success rates regardless of age."
+      }
+    }
+  },
+  "faq": {
+    "eyebrow": "Your Questions, Answered",
+    "heading": "We Know What You're Thinking. Here Are the Answers.",
+    "subheading": "IVF patients do more research than almost any other healthcare patients. These are the questions we hear every day — answered honestly.",
+    "bookCta": "Book a Free Consultation →",
+    "categories": {
+      "process": "Process",
+      "cost": "Cost",
+      "painSafety": "Pain & Safety",
+      "emotional": "Emotional",
+      "male": "Male Infertility",
+      "about": "About Abha Surgy Centre"
+    },
+    "process": {
+      "q1": { "q": "What exactly happens during IVF?", "a": "IVF involves stimulating the ovaries to produce multiple eggs, retrieving them under light sedation, fertilising them with sperm in our lab, culturing embryos for 3–5 days, and transferring the best embryo to your uterus. The entire process takes about 4–6 weeks." },
+      "q2": { "q": "How long does one IVF cycle take?", "a": "A typical IVF cycle takes 4–6 weeks from the start of medication to embryo transfer. This includes 10–14 days of ovarian stimulation, egg retrieval, and embryo transfer 3–5 days later." },
+      "q3": { "q": "Is IVF painful?", "a": "Modern IVF is virtually painless. Egg retrieval is done under light sedation and takes 15–20 minutes. Most patients go home the same day and resume normal activities within a day. Daily injections feel like a small pinch." },
+      "q4": { "q": "What's the difference between IVF, IUI, and ICSI?", "a": "IUI places sperm directly in the uterus. IVF fertilises eggs outside the body. ICSI injects a single sperm directly into each egg — ideal for male factor infertility. Your specialist will recommend the best option for your specific situation." },
+      "q5": { "q": "Can I work during IVF?", "a": "Yes! Most patients continue working throughout their IVF cycle. You may need 1–2 days off for egg retrieval and embryo transfer. We schedule procedures to minimise disruption to your life." },
+      "q6": { "q": "What about diet & lifestyle during IVF?", "a": "We recommend a balanced, nutritious diet rich in proteins, healthy fats, and folic acid. Avoid alcohol, smoking, and excessive caffeine. Light exercise is fine — your specialist will give you personalised guidance." },
+      "q7": { "q": "What are the steps before starting IVF?", "a": "Before IVF, you'll have a thorough consultation, blood tests (AMH, FSH, thyroid), ultrasound, and semen analysis. These help us create your personalised treatment plan." },
+      "q8": { "q": "What is PGT-A genetic testing?", "a": "PGT-A screens embryos for chromosomal abnormalities before transfer. This can improve implantation rates, reduce miscarriage risk, and help select the healthiest embryo." },
+      "q9": { "q": "What happens to extra embryos?", "a": "Extra healthy embryos are frozen (vitrified) for future use. They can be stored for years and used for a sibling pregnancy later, avoiding another full IVF cycle." },
+      "q10": { "q": "What is a frozen embryo transfer (FET)?", "a": "FET uses embryos frozen from a previous cycle. It's simpler, less expensive, and has excellent success rates — often comparable to fresh transfers." }
+    },
+    "cost": {
+      "q1": { "q": "How much does IVF cost at Abha Surgy Centre?", "a": "IVF at Abha Surgy Centre ranges from ₹1,00,000 to ₹1,50,000 per cycle. This includes stimulation medications, monitoring, egg retrieval, and embryo transfer. We believe in transparent pricing with no hidden charges." },
+      "q2": { "q": "Do you have EMI plans?", "a": "Yes! We offer flexible EMI plans starting from just ₹5,000/month. We partner with leading banks and NBFCs to offer 0% interest options on select plans." },
+      "q3": { "q": "Is IVF covered by insurance?", "a": "Some insurance plans now cover fertility treatments. We can help you check your coverage. Even without insurance, our EMI plans and transparent pricing make treatment accessible." },
+      "q4": { "q": "What if we need more than one cycle?", "a": "If a second cycle is needed, we offer discounted rates and can use frozen embryos from the first cycle (FET), which costs significantly less than a full cycle." },
+      "q5": { "q": "What's included in the quoted price?", "a": "Our price includes all consultations, ultrasound monitoring, blood tests during the cycle, egg retrieval, embryology lab charges, and embryo transfer. Medications are quoted separately for transparency." },
+      "q6": { "q": "Are there hidden charges?", "a": "Absolutely not. We believe in 100% transparent pricing. Every cost is discussed upfront during your consultation. No surprises, ever." },
+      "q7": { "q": "Can we pay in installments?", "a": "Yes. We offer flexible payment plans including EMI options, credit card installments, and financing through our banking partners." },
+      "q8": { "q": "Is Abha Surgy Centre cheaper than other clinics?", "a": "Abha Surgy Centre offers transparent, itemised pricing with no bundled packages or upsells — only what your tests and history call for. Quality care shouldn't be a luxury." },
+      "q9": { "q": "What does egg freezing cost?", "a": "Egg freezing at Abha Surgy Centre costs ₹80,000–₹1,50,000, including stimulation, retrieval, and first year of storage. Annual storage fees apply thereafter." },
+      "q10": { "q": "Does ICSI cost more than IVF?", "a": "ICSI costs slightly more than standard IVF (₹1,30,000–₹1,80,000) due to the additional microinjection procedure. It's recommended when male factor infertility is involved." }
+    },
+    "painSafety": {
+      "q1": { "q": "Is egg retrieval painful?", "a": "Not at all. It's done under light IV sedation — you'll be comfortably asleep. The procedure takes 15–20 minutes. Most patients describe mild cramping afterward, similar to period pain, which resolves within a day." },
+      "q2": { "q": "Are IVF medications safe long-term?", "a": "Yes. Decades of research show no significant long-term health risks from IVF medications. They're used for a short period (10–14 days) and are carefully monitored." },
+      "q3": { "q": "What is OHSS and how is it managed?", "a": "OHSS (Ovarian Hyperstimulation Syndrome) is a rare complication where ovaries over-respond to medication. Our careful monitoring and modern protocols have made severe OHSS extremely rare at our centers." },
+      "q4": { "q": "Can IVF cause cancer?", "a": "No. Multiple large-scale studies have conclusively shown that IVF does not increase cancer risk. This is one of the most thoroughly researched questions in reproductive medicine." },
+      "q5": { "q": "Are IVF babies normal and healthy?", "a": "Yes! IVF babies are just as healthy as naturally conceived babies. Over 10 million IVF babies have been born worldwide since 1978, and research consistently shows normal development." },
+      "q6": { "q": "What are the side effects of stimulation medications?", "a": "Common mild side effects include bloating, mood swings, and breast tenderness — similar to PMS symptoms. These are temporary and resolve after the cycle." },
+      "q7": { "q": "What's the recovery time after egg retrieval?", "a": "Most patients rest for 1–2 hours after the procedure and go home the same day. Light activities can be resumed the next day. We recommend avoiding strenuous exercise for a few days." },
+      "q8": { "q": "Is embryo transfer painful?", "a": "Not at all! Embryo transfer is a simple, painless procedure — like a Pap smear. It takes about 15 minutes, requires no anaesthesia, and you can go home shortly after." },
+      "q9": { "q": "Can I exercise during IVF?", "a": "Light exercise like walking and gentle yoga is fine. We recommend avoiding high-impact activities during stimulation and after transfer. Your specialist will guide you." },
+      "q10": { "q": "What sedation is used during egg retrieval?", "a": "We use light IV sedation (conscious sedation). You'll be comfortably asleep during the procedure but will wake up quickly afterward. It's very safe and well-tolerated." }
+    },
+    "emotional": {
+      "q1": { "q": "How do I cope with the two-week wait?", "a": "The TWW is genuinely the hardest part. Stay busy with activities you enjoy, lean on your partner, avoid obsessive Googling. Our counseling team is available throughout. Remember — whatever the result, you are not alone." },
+      "q2": { "q": "How do I talk to family about IVF?", "a": "Share only what you're comfortable with. Some couples keep it private, others find support in sharing. There's no right answer. We offer family counseling sessions to help navigate these conversations." },
+      "q3": { "q": "My partner seems less affected — is this normal?", "a": "Absolutely. Everyone processes fertility challenges differently. Men often internalise their emotions. We encourage both partners to attend counseling — it strengthens your journey together." },
+      "q4": { "q": "What if IVF doesn't work?", "a": "A failed cycle is heartbreaking, and we honour that grief. But one cycle is not the end. We analyse what happened, adjust your protocol, and often achieve success in subsequent cycles. Many of our happiest stories started with a failed first cycle." },
+      "q5": { "q": "I've had multiple failures — should I keep trying?", "a": "Every case is different. We'll review your complete history with fresh eyes and honest assessment. Sometimes a small protocol change makes all the difference. We'll be straightforward about your options." },
+      "q6": { "q": "Do you offer counseling support?", "a": "Yes. Every Abha Surgy Centre center has trained fertility counselors. Counseling is included in your treatment — not an add-on. We believe emotional support is as important as clinical care." },
+      "q7": { "q": "How do I manage anxiety during stimulation?", "a": "Anxiety is completely normal. Mindfulness, gentle walks, and staying connected with your support system help. Our nurses are available 24/7 to answer questions — no concern is too small to call about." },
+      "q8": { "q": "What support is available at night or on weekends?", "a": "Our medical helpline is available 24/7. For emergencies, our centers have on-call doctors. Your anxiety doesn't follow business hours, and neither does our support." },
+      "q9": { "q": "What do I do if I'm grieving a failed cycle?", "a": "Give yourself time and space to grieve — it's a real loss. Talk to our counselor, lean on your partner, and know that grieving doesn't mean giving up. When you're ready, we'll be here." },
+      "q10": { "q": "How does IVF affect our relationship?", "a": "IVF can be stressful on relationships, but many couples tell us it ultimately brought them closer. Open communication, shared decision-making, and couples counseling can make a real difference." }
+    },
+    "male": {
+      "q1": { "q": "The problem is with my sperm — can IVF still work?", "a": "Absolutely. ICSI was designed specifically for male factor infertility and achieves excellent results. Even with very low sperm counts, we can find healthy sperm for fertilisation." },
+      "q2": { "q": "My husband is embarrassed about testing — what should I tell him?", "a": "Male factor contributes to 40–50% of infertility cases — it's incredibly common and nothing to be embarrassed about. Our andrology team creates a comfortable, private, and dignified experience for every man." },
+      "q3": { "q": "What is TESA/PESA?", "a": "TESA (Testicular Sperm Aspiration) and PESA (Percutaneous Epididymal Sperm Aspiration) are minor procedures to retrieve sperm directly from the testes when it's not present in the ejaculate. Done under local anaesthesia." },
+      "q4": { "q": "Can zero sperm count be treated?", "a": "Yes, in many cases. Micro-TESE can find sperm even when semen analysis shows zero count. Our urologists have extensive experience with these advanced techniques." },
+      "q5": { "q": "Does male age affect IVF success?", "a": "Male age has a smaller impact than female age, but sperm quality does decline after 40. DNA fragmentation testing can assess sperm quality beyond standard parameters." },
+      "q6": { "q": "How is ICSI different for male factor?", "a": "In ICSI, our embryologist selects the single healthiest sperm and injects it directly into the egg — bypassing all natural barriers. This makes fertilisation possible even with severely compromised sperm." },
+      "q7": { "q": "What lifestyle changes improve sperm quality?", "a": "Quit smoking, limit alcohol, maintain healthy weight, reduce stress, avoid excessive heat (hot tubs, tight underwear), exercise moderately, and eat antioxidant-rich foods. Improvements can be seen in 2–3 months." },
+      "q8": { "q": "How long does semen analysis take?", "a": "The test itself takes about 30 minutes. Results are typically available within 1–2 days. It's done in a completely private setting with full confidentiality." },
+      "q9": { "q": "Is male factor infertility treatable without surgery?", "a": "Often, yes. Many cases respond to lifestyle changes, medications, or direct sperm selection techniques like ICSI. Surgery (varicocele repair, TESA) is recommended only when necessary." },
+      "q10": { "q": "Do both partners need to come for the first consultation?", "a": "We strongly recommend it. Infertility affects both partners, and having both present helps us create a complete picture and make you both feel equally involved in the journey." }
+    },
+    "about": {
+      "q1": { "q": "Why choose Abha Surgy Centre over other clinics?", "a": "30+ years of family-led care, 3,200+ successful pregnancies, NABH accredited, FRCOG-led clinical governance, transparent pricing, and a team that genuinely cares. Part of the Indira IVF family." },
+      "q2": { "q": "What is NABH accreditation?", "a": "NABH (National Accreditation Board for Hospitals & Healthcare) accreditation means our labs, clinical processes, and patient care meet nationally verified quality standards." },
+      "q3": { "q": "Is Abha Surgy Centre affordable?", "a": "We were founded on the principle that parenthood shouldn't be a luxury. Our pricing is significantly lower than premium hospital IVF, with flexible EMI options starting at ₹5,000/month." },
+      "q4": { "q": "I'm in a small city — is there a center near me?", "a": "We have two centres in Kolkata — Gariahat and Behala. If you're travelling from elsewhere, including Bangladesh, our team can help with visa letters and teleconsultation as a first step." },
+      "q5": { "q": "How experienced are the doctors?", "a": "Our five-doctor family practice includes founders with 30–35+ years of experience, FRCOG credentials, and among India's earliest clinical embryologists." },
+      "q6": { "q": "Can I do teleconsultation first?", "a": "Absolutely! We offer free teleconsultations for patients who can't visit a center immediately. Discuss your situation with a specialist from home, and visit only when you're ready." },
+      "q7": { "q": "What technology do your labs use?", "a": "Our labs use time-lapse embryo monitoring, IMSI, laser-assisted hatching, and vitrification (flash-freezing). We continuously invest in the latest reproductive technology." },
+      "q8": { "q": "Is Abha Surgy Centre part of a larger network?", "a": "Yes. Abha Surgy Centre is part of the Indira IVF family — a trusted network with continuous investment in technology and patient care quality." },
+      "q9": { "q": "How do I choose between Abha Surgy Centre centers in my city?", "a": "All our centers maintain the same quality standards. Choose based on convenience (location, parking) or specific doctor preferences. Our team can help you pick the best fit." },
+      "q10": { "q": "What are your opening hours?", "a": "Most centers are open 9 AM – 7 PM, Monday to Saturday, with Sunday consultations by appointment. Emergency support is available 24/7. Call +91 98310 95626 anytime." }
+    }
+  },
+  "centers": {
+    "eyebrow": "Two Centres in Kolkata",
+    "heading": "Two Centres, One Standard of Care — in Kolkata",
+    "subheading": "Gariahat and Behala — the same family-led standard of IVF and gynaecology care, close to home.",
+    "searchPlaceholder": "Search your city or state...",
+    "searchAria": "Search city",
+    "centersCountSuffix": "{n} centers",
+    "list": {
+      "gariahat": { "name": "Abha Surgy — Gariahat" },
+      "behala": { "name": "Abha Surgy — Behala" }
+    },
+    "ctaHeading": "Not Near a Center?",
+    "ctaBody": "🖥️ Start with a free video consultation from home. Available across India and internationally.",
+    "ctaButton": "Book Teleconsultation"
+  },
+  "csr": {
+    "eyebrow": "Our Commitment to Society",
+    "heading": "Making Parenthood Accessible for Every Indian Family",
+    "subheading": "At Abha Surgy Centre, our responsibility extends beyond clinical walls. We're building a more equitable, aware, and compassionate healthcare ecosystem.",
+    "bannerAlt": "Abha Surgy Centre community outreach and fertility awareness camp",
+    "bannerHeading": "Beyond Medicine. Beyond Borders.",
+    "bannerSub": "Bringing fertility awareness, free camps, and subsidized care to the families who need it most.",
+    "initiatives": {
+      "camps": { "title": "Free Fertility Camps", "desc": "Over 500+ free fertility awareness camps conducted across rural India, providing free diagnostics and consultations to underserved communities.", "stat": "500+", "statLabel": "Camps Conducted" },
+      "subsidy": { "title": "Subsidized IVF for Underprivileged", "desc": "Special financial assistance programs for economically weaker sections, ensuring the dream of parenthood isn't limited by income.", "stat": "10,000+", "statLabel": "Families Supported" },
+      "education": { "title": "Fertility Education & Awareness", "desc": "Nationwide campaigns to break the stigma around infertility, educating communities about reproductive health and treatment options.", "stat": "50 Lakh+", "statLabel": "People Reached" },
+      "green": { "title": "Green Healthcare Initiative", "desc": "Committed to sustainable healthcare practices at our Kolkata centres — energy-efficient labs, reduced medical waste, and eco-conscious operations.", "stat": "2", "statLabel": "Green Centers" },
+      "mental": { "title": "Mental Health & Counseling Support", "desc": "Free emotional wellness sessions for couples undergoing fertility treatment. Dedicated counselors available at every center.", "stat": "24/7", "statLabel": "Counseling Support" }
+    }
+  },
+  "tools": {
+    "eyebrow": "Pregnancy Tools",
+    "heading": "Pregnancy Calculator Tools for Confident Planning",
+    "subheading": "As you plan your journey to parenthood, our personalised pregnancy calculator tools help you schedule, track, and stay informed at every step.",
+    "items": {
+      "pregnancy": { "title": "Pregnancy Calculator", "desc": "Track your pregnancy week by week and understand what's happening at every stage." },
+      "ovulation": { "title": "Ovulation Calculator", "desc": "Find your most fertile days to maximise your chances of conception naturally." },
+      "conception": { "title": "Conception Calculator", "desc": "Estimate the probable date of conception based on your cycle and due date." },
+      "period": { "title": "Period Calculator", "desc": "Predict your next period and understand your menstrual cycle patterns." },
+      "dueDate": { "title": "Due Date Calculator", "desc": "Calculate your expected delivery date and plan your pregnancy journey ahead." }
+    }
+  },
+  "successCalc": {
+    "eyebrow": "Your Personalised Estimate",
+    "heading": "What Are Your Chances? Get a Data-Driven Estimate",
+    "subheading": "This calculator uses age and diagnosis data from 12,400+ Abha Surgy Centre cycles to give you a personalised probability range.",
+    "ageLabel": "Your Age:",
+    "diagnosesLabel": "Diagnosis (select all that apply)",
+    "prevCyclesLabel": "Previous IVF Cycles",
+    "diagnoses": {
+      "pcos": "PCOS",
+      "lowSperm": "Low Sperm Count",
+      "endometriosis": "Endometriosis",
+      "unexplained": "Unexplained",
+      "tubal": "Tubal Factor",
+      "lowAmh": "Low AMH",
+      "advancedAge": "Advanced Age",
+      "firstTime": "None (First Time)"
+    },
+    "estimatedRangeLabel": "Estimated Success Range",
+    "chart": {
+      "national": "National Avg",
+      "abha": "Abha Surgy Avg",
+      "you": "Your Estimate"
+    },
+    "disclaimer": "* This is an estimate based on aggregate clinical data. Your actual probability will be discussed with your specialist during consultation.",
+    "cta": "Get Your Personalised Assessment"
+  },
+  "afford": {
+    "eyebrow": "Make It Affordable",
+    "heading": "₹ Smart Investment Calculator — See What IVF Really Costs",
+    "treatmentLabel": "Treatment",
+    "cityTierLabel": "City Tier",
+    "emiTenureLabel": "EMI Tenure: {months} months",
+    "tiers": {
+      "metro": "Metro",
+      "tier2": "Tier-2",
+      "tier3": "Tier-3"
+    },
+    "treatmentCost": "Treatment Cost",
+    "monthlyEmi": "Monthly EMI",
+    "vsWait": "vs. Waiting Cost",
+    "vsWaitBody": "Biological clock is ticking — cost of delay can be higher",
+    "emiSuffix": "/month",
+    "cards": {
+      "iui": { "name": "IUI", "range": "₹8,000–₹15,000 / cycle", "includes": "Sperm prep, IUI procedure, 1 monitoring scan" },
+      "ivf": { "name": "IVF", "range": "₹1,00,000–₹1,50,000 / cycle", "includes": "Stimulation meds, monitoring, retrieval, transfer", "badge": "Most Popular" },
+      "ivfIcsi": { "name": "IVF + ICSI", "range": "₹1,30,000–₹1,80,000 / cycle", "includes": "All IVF + direct sperm injection" }
+    },
+    "includesPrefix": "Includes:",
+    "emiBanner": "💡 EMI plans available from ₹5,000/month | 0% interest options with partner banks | No hidden charges",
+    "ctaBanner": "Get Detailed Estimate"
+  },
+  "empathy": {
+    "body": "💙 If you've experienced a failed cycle or recurrent pregnancy loss — we understand this may be one of the hardest seasons of your life. You are not alone. Our specialists approach every returning patient with renewed thinking, complete privacy, and genuine hope. There are almost always more options. Please speak with us.",
+    "cta": "Talk to a Specialist About Next Steps"
+  },
+  "cta": {
+    "heading": "Your Dream of Parenthood Is Worth Fighting For",
+    "subheading": "Thousands of families started exactly where you are. One free consultation can change everything.",
+    "callTitle": "📞 Call Free",
+    "callPhone": "+91 98310 95626",
+    "callHours": "Mon–Sat, walk-ins welcome",
+    "bookTitle": "📅 Book Free Consultation",
+    "bookSub": "See a specialist in 3–5 days",
+    "bookNow": "Book Now",
+    "waTitle": "💬 WhatsApp Us",
+    "waSub": "Chat now, no commitment"
+  },
+  "footer": {
+    "brand": "Abha Surgy Centre",
+    "location": "Kolkata · Est. 1995",
+    "italicTagline": "From hope to happiness — written in tiny footsteps",
+    "about": "A family-led IVF and gynaecology practice in Kolkata, quietly helping couples become parents since 1995. Part of the Indira IVF family.",
+    "bangladeshLabel": "Bangladesh:",
+    "contactSuffix": "Gariahat · Behala · Kolkata",
+    "asFeatured": "As featured in: Times of India · ABP Live (Doc Talks) · Aajkaal · ABP Ananda · Hindustan Times",
+    "bookConsultation": "Book Consultation",
+    "whatsapp": "WhatsApp",
+    "treatments": "Treatments",
+    "company": "Company",
+    "support": "Support",
+    "copyright": "© 1995–2026 Abha Surgy Centre. Part of the Indira IVF family.",
+    "treatmentsList": {
+      "ivf": "IVF",
+      "iui": "IUI",
+      "icsi": "ICSI",
+      "eggFreezing": "Egg Freezing",
+      "pgta": "PGT-A",
+      "fet": "FET",
+      "maleInfertility": "Male Infertility",
+      "donorEggs": "Donor Eggs"
+    },
+    "companyList": {
+      "about": "About Us",
+      "doctors": "Our Doctors",
+      "centers": "Centers",
+      "stories": "Success Stories",
+      "blog": "Blog",
+      "careers": "Careers",
+      "press": "Press"
+    },
+    "supportList": {
+      "faq": "FAQ",
+      "contact": "Contact Us",
+      "privacy": "Privacy Policy",
+      "portal": "Patient Portal",
+      "teleconsult": "Teleconsultation",
+      "anyatama": "Anyatama",
+      "blossom": "Blossom"
+    }
+  },
+  "intentQuiz": {
+    "thankYou": "Thank You! 🙏",
+    "thankYouBody": "Our fertility specialist will call you within 24 hours with your personalised plan.",
+    "stepLabel": "Step {n} of 3",
+    "steps": {
+      "duration": {
+        "question": "How long have you been trying to conceive?",
+        "options": {
+          "lt1": "< 1 year",
+          "12": "1–2 years",
+          "25": "2–5 years",
+          "gt5": "5+ years"
+        }
+      },
+      "prior": {
+        "question": "Have you tried fertility treatment before?",
+        "options": {
+          "none": "No, this is our first time",
+          "iui": "Yes, IUI",
+          "ivf": "Yes, IVF",
+          "multi": "Multiple failed cycles"
+        }
+      },
+      "situation": {
+        "question": "What best describes your situation?",
+        "options": {
+          "pcos": "PCOS",
+          "lowSperm": "Low sperm count",
+          "endometriosis": "Endometriosis",
+          "unexplained": "Unexplained",
+          "notSure": "Not sure"
+        }
+      }
+    },
+    "formHeading": "Get Your Personalised Plan 🎯",
+    "formSub": "A fertility specialist will reach out within 24 hours.",
+    "namePlaceholder": "Your Name",
+    "phonePlaceholder": "Phone Number",
+    "cityPlaceholder": "Your City",
+    "submit": "Get My Personalised Plan",
+    "privacyNote": "100% confidential. No spam. Free consultation."
+  },
+  "mobileBar": {
+    "regionAria": "Quick contact actions",
+    "book": "Book",
+    "bookAria": "Book a free consultation",
+    "call": "Call",
+    "callAria": "Call Abha Surgy Centre",
+    "whatsapp": "WhatsApp",
+    "whatsappAria": "Chat with us on WhatsApp"
+  }
+}

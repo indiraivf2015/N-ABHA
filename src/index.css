@@ -1,0 +1,244 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 34 33% 98%;
+    --foreground: 240 20% 14%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 20% 14%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 20% 14%;
+
+    --primary: 340 75% 47%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 340 75% 57%;
+    --primary-pale: 340 70% 95%;
+
+    --secondary: 240 33% 14%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 14% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 340 75% 47%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 20% 89%;
+    --input: 214 20% 89%;
+    --ring: 340 75% 47%;
+
+    --radius: 1rem;
+
+    --success: 152 44% 48%;
+    --success-foreground: 0 0% 100%;
+
+    --gold: 43 50% 54%;
+    --gold-pale: 43 60% 95%;
+
+    --cream: 34 33% 98%;
+    --warm-white: 0 0% 100%;
+    --slate-text: 215 19% 35%;
+    --red-accent: 4 59% 46%;
+    --red-pale: 4 70% 96%;
+    --green-wa: 142 70% 45%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 216 28% 7%;
+    --foreground: 213 15% 82%;
+
+    --card: 215 25% 11%;
+    --card-foreground: 213 15% 82%;
+
+    --popover: 215 25% 11%;
+    --popover-foreground: 213 15% 82%;
+
+    --primary: 340 75% 52%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 340 75% 62%;
+    --primary-pale: 340 40% 18%;
+
+    --secondary: 215 25% 15%;
+    --secondary-foreground: 213 15% 82%;
+
+    --muted: 215 20% 16%;
+    --muted-foreground: 215 10% 55%;
+
+    --accent: 340 75% 52%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 63% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 20% 18%;
+    --input: 215 20% 18%;
+    --ring: 340 75% 52%;
+
+    --gold: 43 50% 54%;
+    --gold-pale: 43 30% 15%;
+
+    --cream: 216 28% 7%;
+    --warm-white: 215 25% 11%;
+    --slate-text: 213 15% 65%;
+    --red-accent: 4 59% 50%;
+    --red-pale: 4 30% 15%;
+    --green-wa: 142 70% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html, body {
+    overflow-x: hidden;
+    max-width: 100%;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-body), 'Inter', system-ui, -apple-system, sans-serif;
+    font-feature-settings: "ss01", "cv11";
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display), 'Manrope', system-ui, -apple-system, sans-serif;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display), 'Manrope', system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+  .font-body {
+    font-family: var(--font-body), 'Inter', system-ui, sans-serif;
+  }
+  .font-sans-display {
+    font-family: var(--font-display), 'Manrope', system-ui, sans-serif;
+  }
+  .shadow-soft {
+    box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+  }
+  .shadow-card {
+    box-shadow: 0 8px 40px rgba(0,0,0,0.10);
+  }
+  .shadow-soft-lg {
+    box-shadow: 0 4px 6px rgba(0,0,0,0.03), 0 12px 28px rgba(0,0,0,0.06);
+  }
+  .shadow-soft-xl {
+    box-shadow: 0 8px 16px rgba(0,0,0,0.04), 0 24px 48px rgba(0,0,0,0.08);
+  }
+  .glow-primary {
+    box-shadow: 0 0 24px -4px hsl(var(--primary) / 0.25);
+  }
+}
+
+/* Skip to content */
+.skip-link {
+  @apply sr-only focus:not-sr-only focus:absolute focus:top-0 focus:left-0 focus:z-[9999] focus:bg-primary focus:text-primary-foreground focus:px-4 focus:py-2;
+}
+
+@keyframes float-up {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+}
+
+@keyframes pulse-green {
+  0% { box-shadow: 0 0 0 0 rgba(37,211,102,0.5); }
+  100% { box-shadow: 0 0 0 14px transparent; }
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(1); opacity: 0.6; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+
+@keyframes flip-card {
+  from { transform: rotateY(0deg); }
+  to { transform: rotateY(180deg); }
+}
+
+@keyframes count-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@layer utilities {
+  /* CSS scroll-snap content shelves: mobile-first, manual control only */
+  .snap-shelf {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    scroll-padding-inline: 1rem;
+    padding-inline: 1rem;
+    padding-bottom: 0.5rem;
+    /* When the shelf isn't overflowing (e.g. a filter leaves a single card),
+       centre the items. `safe` falls back to flex-start when overflowing so
+       the first card never gets clipped off-screen and the user can still
+       scroll to reach every card. */
+    justify-content: safe center;
+  }
+  .snap-shelf > * {
+    scroll-snap-align: start;
+    flex: 0 0 auto;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Reserve space for the mobile sticky action bar so content never sits under it. */
+  .has-mobile-bar {
+    padding-bottom: calc(72px + env(safe-area-inset-bottom));
+  }
+  @media (min-width: 1024px) {
+    .has-mobile-bar {
+      padding-bottom: 0;
+    }
+  }
+}
+
+/* Respect users who ask for reduced motion: disable autoplay-style animations
+   and snap smoothness, but keep functional scrolling. */
+@media (prefers-reduced-motion: reduce) {
+  .snap-shelf {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
