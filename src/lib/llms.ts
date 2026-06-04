@@ -39,10 +39,10 @@ export function buildLlmsTxt(): string {
   return lines.join("\n");
 }
 
-export function buildLlmsFullTxt(): string {
+export async function buildLlmsFullTxt(): Promise<string> {
   const treatments = getTreatments();
   const doctors = getDoctors();
-  const blogs = getBlogs();
+  const blogs = await getBlogs();
 
   const lines = [
     buildLlmsTxt(),

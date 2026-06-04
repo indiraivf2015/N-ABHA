@@ -17,7 +17,7 @@ const staticPaths = [
   "/cost-calculator",
 ];
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const base = clinic.siteUrl;
   const now = new Date();
 
@@ -49,7 +49,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.85,
   }));
 
-  const blogEntries = getBlogs().map((b) => ({
+  const blogEntries = (await getBlogs()).map((b) => ({
     url: `${base}/blog/${b.frontmatter.slug}`,
     lastModified: new Date(b.frontmatter.dateModified),
     changeFrequency: "monthly" as const,

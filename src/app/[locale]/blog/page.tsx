@@ -10,8 +10,8 @@ export const metadata = buildMetadata({
   path: "/blog",
 });
 
-export default function BlogIndexPage() {
-  const posts = getBlogs();
+export default async function BlogIndexPage() {
+  const posts = await getBlogs();
   return (
     <SiteLayout showWidgets={false}>
       <div className="container py-12 lg:py-16">

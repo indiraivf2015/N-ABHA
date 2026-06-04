@@ -14,12 +14,13 @@ import { clinic } from "@/config/clinic";
 type Props = { params: Promise<{ slug: string }> };
 
 export async function generateStaticParams() {
-  return getBlogs().map((b) => ({ slug: b.frontmatter.slug }));
+  const blogs = await getBlogs();
+  return blogs.map((b) => ({ slug: b.frontmatter.slug }));
 }
 
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
-  const doc = getBlog(slug);
+  const doc = await getBlog(slug);
   if (!doc) return {};
   return buildMetadata({
     title: doc.frontmatter.title,
@@ -30,7 +31,7 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function BlogPostPage({ params }: Props) {
   const { slug } = await params;
-  const doc = getBlog(slug);
+  const doc = await getBlog(slug);
   if (!doc) notFound();
 
   const { frontmatter, content } = doc;
