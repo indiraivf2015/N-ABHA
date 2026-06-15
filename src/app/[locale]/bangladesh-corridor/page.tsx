@@ -1,10 +1,10 @@
-import Link from "next/link";
 import { Globe } from "lucide-react";
 import { clinic } from "@/config/clinic";
 import { buildMetadata } from "@/lib/metadata";
 import { SiteLayout } from "@/components/layout/SiteLayout";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { AnswerFirstBlock } from "@/components/content/AnswerFirstBlock";
+import BookConsultationLink from "@/components/BookConsultationLink";
 
 const answerFirst =
   "Abha Surgy Centre offers a dedicated Bangladesh Care Corridor for patients travelling from Bangladesh: visa support letters, station pick-up in Kolkata, and consultations in Bangla. Call our Bangladesh line at +91 79803 31296 or WhatsApp to begin with a teleconsultation before you travel.";
@@ -53,9 +53,9 @@ export default function BangladeshCorridorPage() {
         </div>
 
         <p className="mt-10">
-          <Link href="/contact" className="font-body text-sm font-semibold text-primary hover:underline">
+          <BookConsultationLink className="font-body text-sm font-semibold text-primary hover:underline">
             Book a teleconsultation →
-          </Link>
+          </BookConsultationLink>
         </p>
       </div>
     </SiteLayout>

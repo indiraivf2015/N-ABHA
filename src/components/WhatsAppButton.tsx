@@ -39,7 +39,8 @@ const WhatsAppButton = () => {
       href={`https://wa.me/919831095626?text=${msg}`}
       target="_blank"
       rel="noopener noreferrer"
-      className="hidden lg:flex fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-green-wa text-primary-foreground shadow-card items-center justify-center hover:scale-105 transition-transform animate-pulse-green"
+      className="hidden lg:flex fixed bottom-6 right-6 z-50 w-13 h-13 rounded-full bg-green-wa text-primary-foreground shadow-card items-center justify-center hover:scale-105 transition-transform"
+      style={{ width: 52, height: 52 }}
       aria-label="Chat on WhatsApp"
     >
       <svg className="w-7 h-7" viewBox="0 0 24 24" fill="white">

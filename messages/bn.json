@@ -14,6 +14,17 @@
     "mobileBar.whatsapp = 'WhatsApp' (kept as English brand name)",
     "mobileBar.whatsappAria = 'WhatsApp-এ আমাদের সাথে চ্যাট করুন' (Chat with us on WhatsApp)"
   ],
+  "utilityBar": {
+    "ariaLabel": "ইউটিলিটি নেভিগেশন",
+    "hours": "সোম–শনি · ০৯:০০–১৯:০০",
+    "quickExit": "দ্রুত প্রস্থান",
+    "exitPrivacy": "প্রাইভেসি বন্ধ করুন",
+    "quickExitTitle": "দ্রুত প্রস্থান — এই পৃষ্ঠাটি লুকান",
+    "nightMode": "নাইট মোড",
+    "lightMode": "লাইট মোড",
+    "toggleNightAria": "নাইট মোড টগল করুন",
+    "switchLanguageAria": "ভাষা পরিবর্তন করুন"
+  },
   "nav": {
     "skipToMain": "মূল কনটেন্টে যান",
     "phone": "+91 98310 95626",
@@ -31,6 +42,7 @@
       "treatments": "চিকিৎসা",
       "process": "আমাদের প্রক্রিয়া",
       "doctors": "চিকিৎসক",
+      "centres": "কেন্দ্র",
       "successRates": "সাফল্যের হার",
       "costCalculator": "খরচের হিসাব",
       "stories": "সাফল্যের গল্প",
@@ -579,46 +591,73 @@
     "waSub": "এখনই চ্যাট করুন, কোনো প্রতিশ্রুতি নেই"
   },
   "footer": {
-    "brand": "অভা সার্জি সেন্টার",
-    "location": "কলকাতা · প্রতিষ্ঠা ১৯৯৫",
-    "italicTagline": "আশা থেকে আনন্দ পর্যন্ত — ছোট পদচিহ্নে লেখা",
-    "about": "কলকাতার একটি পরিবার-নেতৃত্বাধীন IVF ও স্ত্রীরোগ প্র্যাকটিস, ১৯৯৫ সাল থেকে নীরবে দম্পতিদের বাবা-মা হতে সাহায্য করছে। Indira IVF পরিবারের অংশ।",
-    "bangladeshLabel": "বাংলাদেশ:",
-    "contactSuffix": "গড়িয়াহাট · বেহালা · কলকাতা",
-    "asFeatured": "ফিচারড: Times of India · ABP Live (Doc Talks) · Aajkaal · ABP Ananda · Hindustan Times",
-    "bookConsultation": "পরামর্শ বুক করুন",
-    "whatsapp": "WhatsApp",
-    "treatments": "চিকিৎসা",
-    "company": "কোম্পানি",
-    "support": "সহায়তা",
+    "followUs": "_TODO_BN_TRANSLATE Follow us on",
+    "bangladeshNote": "_TODO_BN_TRANSLATE Patients from Bangladesh can reach us on",
+    "phone": "_TODO_BN_TRANSLATE Phone:",
     "copyright": "© ১৯৯৫–২০২৬ অভা সার্জি সেন্টার। Indira IVF পরিবারের অংশ।",
+    "headings": {
+      "about": "_TODO_BN_TRANSLATE About",
+      "resources": "_TODO_BN_TRANSLATE Resources",
+      "treatments": "_TODO_BN_TRANSLATE Treatments",
+      "services": "_TODO_BN_TRANSLATE Services",
+      "stories": "_TODO_BN_TRANSLATE Success Stories",
+      "media": "_TODO_BN_TRANSLATE Media",
+      "careers": "_TODO_BN_TRANSLATE Careers",
+      "contact": "_TODO_BN_TRANSLATE Contact",
+      "address": "_TODO_BN_TRANSLATE Our Address"
+    },
+    "aboutList": {
+      "whoWeAre": "_TODO_BN_TRANSLATE Who We Are",
+      "vision": "_TODO_BN_TRANSLATE Vision & Mission",
+      "team": "_TODO_BN_TRANSLATE Our Team",
+      "awards": "_TODO_BN_TRANSLATE Awards & Recognitions"
+    },
+    "resourcesList": {
+      "faqs": "_TODO_BN_TRANSLATE FAQs",
+      "symptoms": "_TODO_BN_TRANSLATE Pregnancy Symptoms",
+      "challenges": "_TODO_BN_TRANSLATE Facing IVF Challenges",
+      "lifestyle": "_TODO_BN_TRANSLATE Health & Lifestyle Tips",
+      "needIvf": "_TODO_BN_TRANSLATE Do You Need IVF?",
+      "gynae": "_TODO_BN_TRANSLATE Gynaecology Issues",
+      "menopause": "_TODO_BN_TRANSLATE Embracing Menopause"
+    },
     "treatmentsList": {
-      "ivf": "IVF",
-      "iui": "IUI",
-      "icsi": "ICSI",
-      "eggFreezing": "ডিম্বাণু ফ্রিজিং",
-      "pgta": "PGT-A",
-      "fet": "FET",
-      "maleInfertility": "Male Infertility",
-      "donorEggs": "ডোনার ডিম্বাণু"
+      "gynaecology": "_TODO_BN_TRANSLATE Gynaecology",
+      "fertility": "_TODO_BN_TRANSLATE Fertility Treatments",
+      "testing": "_TODO_BN_TRANSLATE Fertility Testing"
     },
-    "companyList": {
-      "about": "আমাদের সম্পর্কে",
-      "doctors": "আমাদের চিকিৎসক",
-      "centers": "কেন্দ্র",
-      "stories": "সাফল্যের গল্প",
-      "blog": "ব্লগ",
-      "careers": "কর্মজীবন",
-      "press": "প্রেস"
+    "servicesList": {
+      "donor": "_TODO_BN_TRANSLATE Donor Programmes",
+      "overseas": "_TODO_BN_TRANSLATE Overseas Patients"
     },
-    "supportList": {
-      "faq": "FAQ",
-      "contact": "যোগাযোগ",
-      "privacy": "প্রাইভেসি পলিসি",
-      "portal": "রোগী পোর্টাল",
-      "teleconsult": "টেলিকনসালটেশন",
-      "anyatama": "Anyatama",
-      "blossom": "Blossom"
+    "storiesList": {
+      "patient": "_TODO_BN_TRANSLATE Patient Stories",
+      "doctors": "_TODO_BN_TRANSLATE Doctors' Speak",
+      "cases": "_TODO_BN_TRANSLATE Case Studies",
+      "rates": "_TODO_BN_TRANSLATE Success Rates"
+    },
+    "mediaList": {
+      "press": "_TODO_BN_TRANSLATE Press Reports",
+      "digital": "_TODO_BN_TRANSLATE Digital News",
+      "gallery": "_TODO_BN_TRANSLATE Gallery",
+      "images": "_TODO_BN_TRANSLATE Images",
+      "videos": "_TODO_BN_TRANSLATE Videos",
+      "events": "_TODO_BN_TRANSLATE Events",
+      "blog": "_TODO_BN_TRANSLATE Blog",
+      "social": "_TODO_BN_TRANSLATE Abha on Social",
+      "newsletter": "_TODO_BN_TRANSLATE Newsletter"
+    },
+    "careersList": {
+      "join": "_TODO_BN_TRANSLATE Join Us",
+      "openings": "_TODO_BN_TRANSLATE Current Openings",
+      "apply": "_TODO_BN_TRANSLATE Apply Now",
+      "employees": "_TODO_BN_TRANSLATE Employees Speak"
+    },
+    "contactList": {
+      "clinics": "_TODO_BN_TRANSLATE Our Clinics",
+      "team": "_TODO_BN_TRANSLATE Our Team",
+      "book": "_TODO_BN_TRANSLATE Book a Consultation",
+      "query": "_TODO_BN_TRANSLATE Post a Query"
     }
   },
   "intentQuiz": {
@@ -666,10 +705,230 @@
   "mobileBar": {
     "regionAria": "দ্রুত যোগাযোগের অপশন",
     "book": "বুক করুন",
+    "bookPrimary": "ফ্রি পরামর্শ বুক করুন",
     "bookAria": "বিনামূল্যে পরামর্শ বুক করুন",
     "call": "কল করুন",
     "callAria": "অভা সার্জি সেন্টারে কল করুন",
     "whatsapp": "WhatsApp",
-    "whatsappAria": "WhatsApp-এ আমাদের সাথে চ্যাট করুন"
+    "whatsappAria": "WhatsApp-এ আমাদের সাথে চ্যাট করুন",
+    "openNow": "এখন উপলব্ধ"
+  },
+  "bookDialog": {
+    "title": "বিনামূল্যে পরামর্শ বুক করুন",
+    "subtitle": "আপনার তথ্য শেয়ার করুন। আমাদের টিম ২৪ ঘণ্টার মধ্যে আপনাকে কল করবে — কোনো স্প্যাম নয়।",
+    "brandHeading": "কলকাতায় ৩০+ বছরের বিশ্বাস",
+    "brandSub": "ডাঃ সৌরেন্দ্রনাথ বোস এবং অভা সার্জি সেন্টার টিম দ্বারা ব্যক্তিগতভাবে পরিচালিত।",
+    "trustLine": "৩,২০০+ পরিবার · বেহালা ও রাসবিহারী",
+    "tabPhone": "মোবাইল নম্বর",
+    "tabEmail": "ইমেইল আইডি",
+    "name": "আপনার নাম",
+    "phone": "মোবাইল নম্বর",
+    "email": "ইমেইল ঠিকানা",
+    "terms": "আমি Terms of Use এবং Privacy Policy-তে সম্মত।",
+    "termsLink": "শর্তাবলী",
+    "privacyLink": "গোপনীয়তা",
+    "cta": "কলব্যাক অনুরোধ করুন",
+    "ctaSending": "পাঠানো হচ্ছে…",
+    "secureNote": "গোপনীয়। আমরা আপনার তথ্য কখনই শেয়ার করি না।",
+    "successTitle": "ধন্যবাদ, আমরা শীঘ্রই যোগাযোগ করব।",
+    "successBody": "আমাদের কেয়ার টিম ২৪ ঘণ্টার মধ্যে কলকাতার একটি নম্বর থেকে কল করবে। জরুরি হলে আপনি +৯১ ৯৮৩১০ ৯৫৬২৬ নম্বরেও কল করতে পারেন।",
+    "successClose": "বন্ধ করুন",
+    "close": "ডায়ালগ বন্ধ করুন",
+    "errorRequired": "অনুগ্রহ করে সমস্ত ক্ষেত্র পূরণ করুন এবং শর্তাবলী মেনে নিন।",
+    "errorPhone": "অনুগ্রহ করে একটি বৈধ ১০ অঙ্কের মোবাইল নম্বর লিখুন।",
+    "errorEmail": "অনুগ্রহ করে একটি বৈধ ইমেইল ঠিকানা লিখুন।"
+  },
+  "_TODO_BN_TRANSLATE": "All keys below are English placeholders awaiting Bengali translation. Search for _TODO_BN_TRANSLATE to find untranslated keys.",
+  "heroV4": {
+    "eyebrow": "প্রতিষ্ঠিত ১৯৯৫ · কলকাতা",
+    "headline": "_TODO_BN_TRANSLATE Personal fertility care, since 1995.",
+    "tagline": "_TODO_BN_TRANSLATE Trusted IVF and gynaecology in Kolkata, led by FRCOG-qualified specialists.",
+    "searchPlaceholder": "_TODO_BN_TRANSLATE Find a doctor or treatment…",
+    "searchAria": "_TODO_BN_TRANSLATE Search for a doctor or treatment",
+    "searchCta": "_TODO_BN_TRANSLATE Search",
+    "imageAlt": "একজন মা তার নবজাতক সন্তানকে চুমু খাচ্ছেন — সম্মতিতে ব্যবহৃত রোগীর ছবি।",
+    "ctas": {
+      "book": "_TODO_BN_TRANSLATE Book Appointment",
+      "findDoctor": "_TODO_BN_TRANSLATE Find a Doctor",
+      "exploreTreatments": "_TODO_BN_TRANSLATE Explore Treatments"
+    }
+  },
+  "specialtyPanel": {
+    "title": "_TODO_BN_TRANSLATE Areas of Expertise",
+    "subtitle": "_TODO_BN_TRANSLATE Family-led fertility & gynaecology care for 30+ years",
+    "scrollUpAria": "_TODO_BN_TRANSLATE Scroll up specialty list",
+    "scrollDownAria": "_TODO_BN_TRANSLATE Scroll down specialty list",
+    "knowMore": "_TODO_BN_TRANSLATE Know More",
+    "items": {
+      "ivf": { "name": "IVF", "headline": "_TODO_BN_TRANSLATE 12,400+ IVF cycles, since 1995", "blurb": "_TODO_BN_TRANSLATE", "imageAlt": "_TODO_BN_TRANSLATE" },
+      "icsi": { "name": "ICSI", "headline": "_TODO_BN_TRANSLATE Microinjection where it matters", "blurb": "_TODO_BN_TRANSLATE", "imageAlt": "_TODO_BN_TRANSLATE" },
+      "iui": { "name": "IUI", "headline": "_TODO_BN_TRANSLATE A measured first step", "blurb": "_TODO_BN_TRANSLATE", "imageAlt": "_TODO_BN_TRANSLATE" },
+      "egg-freezing": { "name": "_TODO_BN_TRANSLATE Egg Freezing", "headline": "_TODO_BN_TRANSLATE Vitrification, on your timeline", "blurb": "_TODO_BN_TRANSLATE", "imageAlt": "_TODO_BN_TRANSLATE" },
+      "recurrent-pregnancy-loss": { "name": "_TODO_BN_TRANSLATE Recurrent Loss", "headline": "_TODO_BN_TRANSLATE A structured investigation", "blurb": "_TODO_BN_TRANSLATE", "imageAlt": "_TODO_BN_TRANSLATE" },
+      "male-infertility": { "name": "_TODO_BN_TRANSLATE Male Infertility", "headline": "_TODO_BN_TRANSLATE Beyond the semen analysis", "blurb": "_TODO_BN_TRANSLATE", "imageAlt": "_TODO_BN_TRANSLATE" },
+      "pcos": { "name": "PCOS", "headline": "_TODO_BN_TRANSLATE A long-term plan", "blurb": "_TODO_BN_TRANSLATE", "imageAlt": "_TODO_BN_TRANSLATE" },
+      "endometriosis": { "name": "_TODO_BN_TRANSLATE Endometriosis", "headline": "_TODO_BN_TRANSLATE Medical and surgical", "blurb": "_TODO_BN_TRANSLATE", "imageAlt": "_TODO_BN_TRANSLATE" }
+    }
+  },
+  "trustStrip": {
+    "eyebrow": "_TODO_BN_TRANSLATE Accreditations · Press · Network",
+    "labels": {
+      "nabh": "_TODO_BN_TRANSLATE Accredited hospital",
+      "frcog": "_TODO_BN_TRANSLATE Royal College, UK",
+      "toi": "_TODO_BN_TRANSLATE Featured 2023",
+      "abp": "_TODO_BN_TRANSLATE Doc Talks 2024",
+      "indira": "_TODO_BN_TRANSLATE Family network",
+      "established": "_TODO_BN_TRANSLATE Trusted since 1995"
+    }
+  },
+  "specialtyHub": {
+    "eyebrow": "_TODO_BN_TRANSLATE Specialties · Centres of excellence",
+    "title": "_TODO_BN_TRANSLATE Fertility care, every step.",
+    "subtitle": "_TODO_BN_TRANSLATE From a first consultation through to a confirmed pregnancy, eight specialty pathways — each led by a consultant team.",
+    "viewAll": "_TODO_BN_TRANSLATE All treatments",
+    "read": "_TODO_BN_TRANSLATE Read",
+    "items": {
+      "ivf": { "name": "IVF", "description": "_TODO_BN_TRANSLATE" },
+      "icsi": { "name": "ICSI", "description": "_TODO_BN_TRANSLATE" },
+      "iui": { "name": "IUI", "description": "_TODO_BN_TRANSLATE" },
+      "egg-freezing": { "name": "_TODO_BN_TRANSLATE Egg freezing", "description": "_TODO_BN_TRANSLATE" },
+      "recurrent-pregnancy-loss": { "name": "_TODO_BN_TRANSLATE Recurrent pregnancy loss", "description": "_TODO_BN_TRANSLATE" },
+      "male-infertility": { "name": "_TODO_BN_TRANSLATE Male infertility", "description": "_TODO_BN_TRANSLATE" },
+      "pcos": { "name": "PCOS", "description": "_TODO_BN_TRANSLATE" },
+      "endometriosis": { "name": "_TODO_BN_TRANSLATE Endometriosis", "description": "_TODO_BN_TRANSLATE" }
+    }
+  },
+  "findDoctor": {
+    "eyebrow": "_TODO_BN_TRANSLATE Our consultants",
+    "title": "_TODO_BN_TRANSLATE Find a doctor.",
+    "subtitle": "_TODO_BN_TRANSLATE Five consultants across two centres. Filter by specialty, centre, or search by name.",
+    "filters": {
+      "searchPlaceholder": "_TODO_BN_TRANSLATE Search by name…",
+      "specialty": "_TODO_BN_TRANSLATE Specialty",
+      "centre": "_TODO_BN_TRANSLATE Centre",
+      "search": "_TODO_BN_TRANSLATE Search",
+      "specialties": {
+        "reproductiveMedicine": "_TODO_BN_TRANSLATE Reproductive medicine",
+        "gynaecology": "_TODO_BN_TRANSLATE Gynaecology",
+        "embryology": "_TODO_BN_TRANSLATE Embryology",
+        "andrology": "_TODO_BN_TRANSLATE Andrology"
+      }
+    },
+    "countNote": "_TODO_BN_TRANSLATE Showing 4 of 5 consultants",
+    "viewAll": "_TODO_BN_TRANSLATE View all doctors"
+  },
+  "ourCentres": {
+    "eyebrow": "_TODO_BN_TRANSLATE Our centres",
+    "title": "_TODO_BN_TRANSLATE Two centres in Kolkata.",
+    "hours": "_TODO_BN_TRANSLATE Mon–Sat · 09:00–19:00 IST",
+    "viewCentre": "_TODO_BN_TRANSLATE View centre",
+    "openInMaps": "_TODO_BN_TRANSLATE Open in maps",
+    "mapHeadline": "_TODO_BN_TRANSLATE Quietly trusted by families across India and beyond.",
+    "mapCountLabel": "_TODO_BN_TRANSLATE Patients from",
+    "mapCountNumber": "20",
+    "mapCountSuffix": "_TODO_BN_TRANSLATE cities & towns",
+    "mapHubLabel": "_TODO_BN_TRANSLATE Kolkata"
+  },
+  "statsStrip": {
+    "eyebrow": "_TODO_BN_TRANSLATE By the numbers",
+    "headline": "_TODO_BN_TRANSLATE Honest numbers. Audited cycle by cycle.",
+    "lede": "_TODO_BN_TRANSLATE We publish age-stratified outcomes from our own audited records — no rounding up, no bundled packages, no marketing-driven claims. Every figure here can be defended in a second opinion.",
+    "readMethodology": "_TODO_BN_TRANSLATE Read our methodology",
+    "labels": {
+      "years": "_TODO_BN_TRANSLATE Years of practice",
+      "pregnancies": "_TODO_BN_TRANSLATE Successful pregnancies",
+      "centres": "_TODO_BN_TRANSLATE Centres in Kolkata",
+      "rate": "_TODO_BN_TRANSLATE Clinical pregnancy rate"
+    },
+    "captions": {
+      "years": "_TODO_BN_TRANSLATE Continuous practice in Kolkata since 1995.",
+      "pregnancies": "_TODO_BN_TRANSLATE Across IVF, IUI and ICSI cycles.",
+      "centres": "_TODO_BN_TRANSLATE Behala and Rash Behari, under one team.",
+      "rate": "_TODO_BN_TRANSLATE Per cycle, ages 30–34, last 1,200 cycles."
+    }
+  },
+  "journeyV3": {
+    "eyebrow": "_TODO_BN_TRANSLATE What to expect",
+    "title": "_TODO_BN_TRANSLATE A typical patient journey.",
+    "subtitle": "_TODO_BN_TRANSLATE Six steps from your first call to a positive pregnancy test. The timeline varies by individual; this is the median for an IVF cycle.",
+    "steps": {
+      "consultation": { "title": "_TODO_BN_TRANSLATE Initial consultation", "description": "_TODO_BN_TRANSLATE", "duration": "_TODO_BN_TRANSLATE Week 1 · 45 min", "tip": "_TODO_BN_TRANSLATE Welcome ✓" },
+      "investigations": { "title": "_TODO_BN_TRANSLATE Investigations", "description": "_TODO_BN_TRANSLATE", "duration": "_TODO_BN_TRANSLATE Week 2–3", "tip": "_TODO_BN_TRANSLATE Reports ready" },
+      "plan": { "title": "_TODO_BN_TRANSLATE Treatment plan", "description": "_TODO_BN_TRANSLATE", "duration": "_TODO_BN_TRANSLATE Week 3 · 30 min", "tip": "_TODO_BN_TRANSLATE Plan confirmed" },
+      "treatment": { "title": "_TODO_BN_TRANSLATE Ovarian stimulation", "description": "_TODO_BN_TRANSLATE", "duration": "_TODO_BN_TRANSLATE Days 1–12", "tip": "_TODO_BN_TRANSLATE Stimulation begins" },
+      "transfer": { "title": "_TODO_BN_TRANSLATE Retrieval, fertilisation, transfer", "description": "_TODO_BN_TRANSLATE", "duration": "_TODO_BN_TRANSLATE Days 13–18", "tip": "_TODO_BN_TRANSLATE Sperm meets egg" },
+      "followUp": { "title": "_TODO_BN_TRANSLATE Beta hCG and follow-up", "description": "_TODO_BN_TRANSLATE", "duration": "_TODO_BN_TRANSLATE Week 4 onwards", "tip": "_TODO_BN_TRANSLATE Baby is on the way" }
+    }
+  },
+  "successStories": {
+    "eyebrow": "_TODO_BN_TRANSLATE Patient stories",
+    "title": "_TODO_BN_TRANSLATE Three families, three pathways.",
+    "viewAll": "_TODO_BN_TRANSLATE View all 24 stories",
+    "items": {
+      "0": { "headline": "_TODO_BN_TRANSLATE After 11 years and two miscarriages — a daughter.", "quote": "_TODO_BN_TRANSLATE", "author": "_TODO_BN_TRANSLATE Anuradha & Soumik · Kolkata", "imageAlt": "_TODO_BN_TRANSLATE" },
+      "1": { "headline": "_TODO_BN_TRANSLATE One cycle, one transfer, twins.", "quote": "_TODO_BN_TRANSLATE", "author": "_TODO_BN_TRANSLATE Riya · Howrah", "imageAlt": "_TODO_BN_TRANSLATE" },
+      "2": { "headline": "_TODO_BN_TRANSLATE FET after the second IVF cycle — our son.", "quote": "_TODO_BN_TRANSLATE", "author": "_TODO_BN_TRANSLATE Manjusha & Ranjit · Dum Dum", "imageAlt": "_TODO_BN_TRANSLATE" }
+    }
+  },
+  "whyAbhaTiles": {
+    "title": "_TODO_BN_TRANSLATE Why Choose Abha?",
+    "subtitle": "_TODO_BN_TRANSLATE Where care, credentials and outcomes meet — every day.",
+    "items": {
+      "frcog": { "title": "_TODO_BN_TRANSLATE FRCOG, UK", "description": "_TODO_BN_TRANSLATE Royal College of Obstetricians & Gynaecologists, London" },
+      "nabh": { "title": "_TODO_BN_TRANSLATE NABH Accredited", "description": "_TODO_BN_TRANSLATE India's recognised hospital quality norms" },
+      "indira": { "title": "_TODO_BN_TRANSLATE Indira IVF Family", "description": "_TODO_BN_TRANSLATE India's largest dedicated IVF network" },
+      "established": { "title": "_TODO_BN_TRANSLATE Est. 1995", "description": "_TODO_BN_TRANSLATE Three decades of family-led practice" },
+      "pregnancies": { "label": "_TODO_BN_TRANSLATE Successful pregnancies" },
+      "cycles": { "label": "_TODO_BN_TRANSLATE Cycles analysed for our reported outcomes" },
+      "rate": { "label": "_TODO_BN_TRANSLATE Clinical pregnancy rate (ages 30–34)" },
+      "years": { "label": "_TODO_BN_TRANSLATE Years of practice in Kolkata" }
+    }
+  },
+  "blogTeaser": {
+    "eyebrow": "_TODO_BN_TRANSLATE From the practice",
+    "title": "_TODO_BN_TRANSLATE Writing that helps you decide.",
+    "subtitle": "_TODO_BN_TRANSLATE Articles by our consultants on what the evidence actually says.",
+    "viewAll": "_TODO_BN_TRANSLATE All articles",
+    "read": "_TODO_BN_TRANSLATE Read",
+    "minRead": "_TODO_BN_TRANSLATE min read",
+    "categories": {
+      "ivf": "IVF",
+      "infertility": "_TODO_BN_TRANSLATE Infertility",
+      "pcos": "PCOS"
+    },
+    "posts": {
+      "types-of-infertility": { "title": "_TODO_BN_TRANSLATE The four common types of infertility — and what each one means for treatment.", "excerpt": "_TODO_BN_TRANSLATE" },
+      "ivf-success-factors": { "title": "_TODO_BN_TRANSLATE Six factors that quietly determine an IVF cycle's outcome.", "excerpt": "_TODO_BN_TRANSLATE" },
+      "pcos-fertility": { "title": "_TODO_BN_TRANSLATE PCOS and fertility — three things the literature is now clear on.", "excerpt": "_TODO_BN_TRANSLATE" }
+    }
+  },
+  "faqTeaser": {
+    "eyebrow": "_TODO_BN_TRANSLATE Frequently asked",
+    "title": "_TODO_BN_TRANSLATE Questions, answered plainly.",
+    "subtitle": "_TODO_BN_TRANSLATE If your question isn't here, the full FAQ page covers 40+ more — or call us and we'll talk it through.",
+    "viewAll": "_TODO_BN_TRANSLATE Full FAQ",
+    "items": {
+      "whatIsIvf": { "question": "_TODO_BN_TRANSLATE What exactly happens during an IVF cycle?", "answer": "_TODO_BN_TRANSLATE" },
+      "successRates": { "question": "_TODO_BN_TRANSLATE What is the actual success rate at Abha?", "answer": "_TODO_BN_TRANSLATE" },
+      "cost": { "question": "_TODO_BN_TRANSLATE How much does a cycle cost?", "answer": "_TODO_BN_TRANSLATE" },
+      "timeline": { "question": "_TODO_BN_TRANSLATE How long will the whole process take?", "answer": "_TODO_BN_TRANSLATE" },
+      "ageLimits": { "question": "_TODO_BN_TRANSLATE Is there an age limit for IVF?", "answer": "_TODO_BN_TRANSLATE" },
+      "insurance": { "question": "_TODO_BN_TRANSLATE Is IVF covered by insurance?", "answer": "_TODO_BN_TRANSLATE" }
+    }
+  },
+  "bangladeshStrip": {
+    "eyebrow": "_TODO_BN_TRANSLATE International patients",
+    "title": "_TODO_BN_TRANSLATE We see a steady stream of patients from Bangladesh.",
+    "description": "_TODO_BN_TRANSLATE Visa coordination, accommodation guidance near both centres, dedicated case manager for the duration of your stay, and remote follow-up after you return home. Consultations available on WhatsApp.",
+    "contactLabel": "_TODO_BN_TRANSLATE Bangladesh helpline",
+    "learnMore": "_TODO_BN_TRANSLATE Read more"
+  },
+  "ctaBand": {
+    "eyebrow": "_TODO_BN_TRANSLATE Ready to talk?",
+    "title": "_TODO_BN_TRANSLATE Book a 45-minute consultation. We'll do the rest.",
+    "subtitle": "_TODO_BN_TRANSLATE No tests are ordered at the first visit. You leave with a written assessment and a clear plan if you want one — and nothing else.",
+    "primaryCta": "_TODO_BN_TRANSLATE Book a consultation",
+    "whatsappCta": "WhatsApp",
+    "orCall": "_TODO_BN_TRANSLATE or call"
   }
 }

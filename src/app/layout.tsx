@@ -1,32 +1,41 @@
 import type { Metadata } from "next";
-import { Manrope, Inter } from "next/font/google";
+import { Inter, IBM_Plex_Mono } from "next/font/google";
 import { Providers } from "./providers";
+import SplashScreen from "@/components/SplashScreen";
 import "@/index.css";
 
-const manrope = Manrope({
+const inter = Inter({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
+  weight: ["400", "500", "600", "700"],
   variable: "--font-display",
   display: "swap",
 });
 
-const inter = Inter({
+const interBody = Inter({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+  weight: ["400", "500", "600"],
   variable: "--font-body",
   display: "swap",
 });
 
+const plexMono = IBM_Plex_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-mono",
+  display: "swap",
+});
+
 export const metadata: Metadata = {
-  title: "Abha Surgy Centre — IVF & Gynaecology, Kolkata (Est. 1995)",
+  title: "Abha Surgy Centre — IVF & Gynaecology Hospital, Kolkata",
   description:
-    "A family-led IVF and gynaecology practice in Kolkata, quietly helping couples become parents since 1995.",
+    "Abha Surgy Centre — Multispecialty IVF, fertility and gynaecology hospital in Kolkata. Two centres, family-led, NABH accredited, FRCOG qualified. Trusted care since 1995.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${manrope.variable} ${inter.variable} font-body antialiased`}>
+      <body className={`${inter.variable} ${interBody.variable} ${plexMono.variable} font-body antialiased`}>
+        <SplashScreen />
         <Providers>{children}</Providers>
       </body>
     </html>

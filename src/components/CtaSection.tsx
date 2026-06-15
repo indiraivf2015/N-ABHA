@@ -26,7 +26,7 @@ const CtaSection = () => {
             <Calendar className="w-8 h-8 text-primary mx-auto mb-3" />
             <h3 className="font-display text-lg font-bold text-foreground mb-1">{t("bookTitle")}</h3>
             <p className="font-body text-sm text-muted-foreground mb-3">{t("bookSub")}</p>
-            <Button className="w-full rounded-pill bg-primary text-primary-foreground hover:bg-primary-light font-body font-semibold">{t("bookNow")}</Button>
+            <Button className="w-full rounded-pill bg-primary text-primary-foreground hover:bg-brand-pink font-body font-semibold">{t("bookNow")}</Button>
           </div>
           <a href="https://wa.me/919831095626" target="_blank" rel="noopener noreferrer" className="bg-primary-foreground/10 backdrop-blur-sm rounded-2xl p-6 border border-primary-foreground/20 hover:bg-primary-foreground/15 transition-all duration-300">
             <MessageCircle className="w-8 h-8 text-primary-foreground mx-auto mb-3" />

@@ -5,7 +5,7 @@
 
 export const clinic = {
   name: "Abha Surgy Centre",
-  legalName: "Abha Surgy Centre",
+  legalName: "Abha Surgy Healthcare Private Limited (ASHPL)",
   tagline: "From hope to happiness — written in tiny footsteps",
   positioning:
     "A family-led IVF and gynaecology practice in Kolkata, quietly helping couples become parents since 1995.",
@@ -26,28 +26,35 @@ export const clinic = {
 
   email: "care@abhasurgy.com",
 
+  socials: {
+    facebook: "#",
+    instagram: "#",
+    youtube: "#",
+    linkedin: "#",
+  },
+
   centres: [
     {
-      slug: "gariahat",
-      name: "Abha Surgy — Gariahat",
+      slug: "behala",
+      name: "Behala",
       city: "Kolkata",
       region: "West Bengal",
       country: "IN",
-      streetAddress: "Gariahat",
+      streetAddress: "149/4, Biren Roy Road West, Sarsuna, Near Diamond City West",
+      postalCode: "700061",
+      latitude: 22.502,
+      longitude: 88.3016,
+    },
+    {
+      slug: "gariahat",
+      name: "Rash Behari",
+      city: "Kolkata",
+      region: "West Bengal",
+      country: "IN",
+      streetAddress: "131A, Rash Behari Avenue, Dover Terrace, 1st Floor, Gariahat",
       postalCode: "700029",
       latitude: 22.518,
       longitude: 88.3636,
-    },
-    {
-      slug: "behala",
-      name: "Abha Surgy — Behala",
-      city: "Kolkata",
-      region: "West Bengal",
-      country: "IN",
-      streetAddress: "Behala",
-      postalCode: "700034",
-      latitude: 22.502,
-      longitude: 88.3016,
     },
   ] as const,
 

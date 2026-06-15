@@ -154,7 +154,7 @@ const SuccessRateCalculator = () => {
               </p>
 
               <a href="#consult">
-                <Button className="w-full rounded-pill bg-primary text-primary-foreground hover:bg-primary-light font-body font-semibold transition-all duration-300">
+                <Button className="w-full rounded-pill bg-primary text-primary-foreground hover:bg-brand-pink font-body font-semibold transition-all duration-300">
                   {t("cta")} <ArrowRight className="w-4 h-4 ml-1" />
                 </Button>
               </a>
