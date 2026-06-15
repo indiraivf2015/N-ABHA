@@ -143,7 +143,7 @@ const IntentQuiz = () => {
             />
             <Button
               type="submit"
-              className="w-full rounded-pill bg-primary text-primary-foreground hover:bg-brand-pink font-body font-semibold transition-all duration-300"
+              className="w-full rounded-pill bg-primary text-primary-foreground hover:bg-primary-light font-body font-semibold transition-all duration-300"
             >
               {t("submit")} <ArrowRight className="w-4 h-4 ml-1" />
             </Button>

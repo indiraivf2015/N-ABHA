@@ -1,8 +1,8 @@
+import Link from "next/link";
 import { getStories } from "@/lib/content/loader";
 import { buildMetadata } from "@/lib/metadata";
 import { SiteLayout } from "@/components/layout/SiteLayout";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
-import BookConsultationLink from "@/components/BookConsultationLink";
 
 export const metadata = buildMetadata({
   title: "Success Stories",
@@ -40,9 +40,9 @@ export default function StoriesPage() {
           ))}
         </ul>
         <p className="mt-10">
-          <BookConsultationLink className="font-body text-sm font-semibold text-primary hover:underline">
+          <Link href="/contact" className="font-body text-sm font-semibold text-primary hover:underline">
             Start your story — book a free consultation →
-          </BookConsultationLink>
+          </Link>
         </p>
       </div>
     </SiteLayout>

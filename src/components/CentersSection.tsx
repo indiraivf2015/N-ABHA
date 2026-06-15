@@ -84,7 +84,7 @@ const CentersSection = () => {
             {t("ctaBody")}
           </p>
           <a href="#consult">
-            <Button className="rounded-pill bg-primary text-primary-foreground hover:bg-brand-pink font-body font-semibold transition-all duration-300">
+            <Button className="rounded-pill bg-primary text-primary-foreground hover:bg-primary-light font-body font-semibold transition-all duration-300">
               <MapPin className="w-4 h-4 mr-1" /> {t("ctaButton")}
             </Button>
           </a>

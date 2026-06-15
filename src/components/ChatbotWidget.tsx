@@ -174,7 +174,7 @@ const ChatbotWidget = () => {
               />
               <button
                 onClick={() => sendMessage(input)}
-                className="w-9 h-9 rounded-xl bg-primary text-primary-foreground flex items-center justify-center hover:bg-brand-pink transition-colors"
+                className="w-9 h-9 rounded-xl bg-primary text-primary-foreground flex items-center justify-center hover:bg-primary-light transition-colors"
                 aria-label="Send message"
               >
                 <Send className="w-4 h-4" />

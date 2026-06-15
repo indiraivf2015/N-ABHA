@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import Link from "next/link";
 import { getBlog, getBlogs } from "@/lib/content/loader";
 import { buildMetadata } from "@/lib/metadata";
 import { SiteLayout } from "@/components/layout/SiteLayout";
@@ -9,7 +10,6 @@ import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbSchema, organizationSchema } from "@/lib/schema";
 import { clinic } from "@/config/clinic";
-import BookConsultationLink from "@/components/BookConsultationLink";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -90,9 +90,9 @@ export default async function BlogPostPage({ params }: Props) {
           dateModified={frontmatter.dateModified}
         />
         <p className="mt-8">
-          <BookConsultationLink className="font-body text-sm font-semibold text-primary hover:underline">
+          <Link href="/contact" className="font-body text-sm font-semibold text-primary hover:underline">
             Book a free consultation →
-          </BookConsultationLink>
+          </Link>
         </p>
       </article>
     </SiteLayout>

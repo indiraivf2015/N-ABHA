@@ -14,9 +14,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        display: ["var(--font-display)", "Inter", "system-ui", "sans-serif"],
+        display: ["var(--font-display)", "Manrope", "system-ui", "sans-serif"],
         body: ["var(--font-body)", "Inter", "system-ui", "sans-serif"],
-        mono: ["var(--font-mono)", "IBM Plex Mono", "ui-monospace", "SFMono-Regular", "Menlo", "monospace"],
       },
       colors: {
         border: "hsl(var(--border))",
@@ -29,13 +28,6 @@ export default {
           foreground: "hsl(var(--primary-foreground))",
           light: "hsl(var(--primary-light))",
           pale: "hsl(var(--primary-pale))",
-        },
-        // Brand pink — used for consistent hover/accent states.
-        "brand-pink": {
-          DEFAULT: "hsl(var(--brand-pink))",
-          deep: "hsl(var(--brand-pink-deep))",
-          foreground: "hsl(var(--brand-pink-foreground))",
-          pale: "hsl(var(--brand-pink-pale))",
         },
         secondary: {
           DEFAULT: "hsl(var(--secondary))",

@@ -5,7 +5,6 @@ import { SiteLayout } from "@/components/layout/SiteLayout";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { organizationSchema } from "@/lib/schema";
-import BookConsultationLink from "@/components/BookConsultationLink";
 
 export const metadata = buildMetadata({
   title: "About Us",
@@ -61,9 +60,9 @@ export default function AboutPage() {
           <Link href="/doctors" className="font-body text-sm font-semibold text-primary hover:underline mr-6">
             Meet our doctors →
           </Link>
-          <BookConsultationLink className="font-body text-sm font-semibold text-primary hover:underline">
+          <Link href="/contact" className="font-body text-sm font-semibold text-primary hover:underline">
             Book a consultation →
-          </BookConsultationLink>
+          </Link>
         </p>
       </div>
     </SiteLayout>

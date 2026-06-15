@@ -1,15 +1,4 @@
 {
-  "utilityBar": {
-    "ariaLabel": "Utility navigation",
-    "hours": "Mon–Sat · 09:00–19:00",
-    "quickExit": "Quick exit",
-    "exitPrivacy": "Exit privacy",
-    "quickExitTitle": "Quick exit — hide this page",
-    "nightMode": "Night mode",
-    "lightMode": "Light mode",
-    "toggleNightAria": "Toggle night mode",
-    "switchLanguageAria": "Switch language"
-  },
   "nav": {
     "skipToMain": "Skip to main content",
     "phone": "+91 98310 95626",
@@ -27,7 +16,6 @@
       "treatments": "Treatments",
       "process": "Our Process",
       "doctors": "Doctors",
-      "centres": "Centres",
       "successRates": "Success Rates",
       "costCalculator": "Cost Calculator",
       "stories": "Stories",
@@ -576,73 +564,46 @@
     "waSub": "Chat now, no commitment"
   },
   "footer": {
-    "followUs": "Follow us on",
-    "bangladeshNote": "Patients from Bangladesh can reach us on",
-    "phone": "Phone:",
+    "brand": "Abha Surgy Centre",
+    "location": "Kolkata · Est. 1995",
+    "italicTagline": "From hope to happiness — written in tiny footsteps",
+    "about": "A family-led IVF and gynaecology practice in Kolkata, quietly helping couples become parents since 1995. Part of the Indira IVF family.",
+    "bangladeshLabel": "Bangladesh:",
+    "contactSuffix": "Gariahat · Behala · Kolkata",
+    "asFeatured": "As featured in: Times of India · ABP Live (Doc Talks) · Aajkaal · ABP Ananda · Hindustan Times",
+    "bookConsultation": "Book Consultation",
+    "whatsapp": "WhatsApp",
+    "treatments": "Treatments",
+    "company": "Company",
+    "support": "Support",
     "copyright": "© 1995–2026 Abha Surgy Centre. Part of the Indira IVF family.",
-    "headings": {
-      "about": "About",
-      "resources": "Resources",
-      "treatments": "Treatments",
-      "services": "Services",
-      "stories": "Success Stories",
-      "media": "Media",
-      "careers": "Careers",
-      "contact": "Contact",
-      "address": "Our Address"
-    },
-    "aboutList": {
-      "whoWeAre": "Who We Are",
-      "vision": "Vision & Mission",
-      "team": "Our Team",
-      "awards": "Awards & Recognitions"
-    },
-    "resourcesList": {
-      "faqs": "FAQs",
-      "symptoms": "Pregnancy Symptoms",
-      "challenges": "Facing IVF Challenges",
-      "lifestyle": "Health & Lifestyle Tips",
-      "needIvf": "Do You Need IVF?",
-      "gynae": "Gynaecology Issues",
-      "menopause": "Embracing Menopause"
-    },
     "treatmentsList": {
-      "gynaecology": "Gynaecology",
-      "fertility": "Fertility Treatments",
-      "testing": "Fertility Testing"
+      "ivf": "IVF",
+      "iui": "IUI",
+      "icsi": "ICSI",
+      "eggFreezing": "Egg Freezing",
+      "pgta": "PGT-A",
+      "fet": "FET",
+      "maleInfertility": "Male Infertility",
+      "donorEggs": "Donor Eggs"
     },
-    "servicesList": {
-      "donor": "Donor Programmes",
-      "overseas": "Overseas Patients"
-    },
-    "storiesList": {
-      "patient": "Patient Stories",
-      "doctors": "Doctors' Speak",
-      "cases": "Case Studies",
-      "rates": "Success Rates"
-    },
-    "mediaList": {
-      "press": "Press Reports",
-      "digital": "Digital News",
-      "gallery": "Gallery",
-      "images": "Images",
-      "videos": "Videos",
-      "events": "Events",
+    "companyList": {
+      "about": "About Us",
+      "doctors": "Our Doctors",
+      "centers": "Centers",
+      "stories": "Success Stories",
       "blog": "Blog",
-      "social": "Abha on Social",
-      "newsletter": "Newsletter"
+      "careers": "Careers",
+      "press": "Press"
     },
-    "careersList": {
-      "join": "Join Us",
-      "openings": "Current Openings",
-      "apply": "Apply Now",
-      "employees": "Employees Speak"
-    },
-    "contactList": {
-      "clinics": "Our Clinics",
-      "team": "Our Team",
-      "book": "Book a Consultation",
-      "query": "Post a Query"
+    "supportList": {
+      "faq": "FAQ",
+      "contact": "Contact Us",
+      "privacy": "Privacy Policy",
+      "portal": "Patient Portal",
+      "teleconsult": "Teleconsultation",
+      "anyatama": "Anyatama",
+      "blossom": "Blossom"
     }
   },
   "intentQuiz": {
@@ -690,385 +651,10 @@
   "mobileBar": {
     "regionAria": "Quick contact actions",
     "book": "Book",
-    "bookPrimary": "Book free consult",
     "bookAria": "Book a free consultation",
     "call": "Call",
     "callAria": "Call Abha Surgy Centre",
     "whatsapp": "WhatsApp",
-    "whatsappAria": "Chat with us on WhatsApp",
-    "openNow": "Available now"
-  },
-  "bookDialog": {
-    "title": "Book a free consultation",
-    "subtitle": "Share your details. Our team will call you within 24 hours — no spam, no SMS bombing.",
-    "brandHeading": "30 + years of trust in Kolkata",
-    "brandSub": "Personally guided by Dr. Sourendra Nath Bose and the Abha Surgy Centre team.",
-    "trustLine": "3,200+ families · Behala & Rash Behari",
-    "tabPhone": "Mobile Number",
-    "tabEmail": "Email ID",
-    "name": "Your name",
-    "phone": "Mobile number",
-    "email": "Email address",
-    "terms": "I agree to the Terms of Use and Privacy Policy.",
-    "termsLink": "Terms",
-    "privacyLink": "Privacy",
-    "cta": "Request callback",
-    "ctaSending": "Sending…",
-    "secureNote": "Confidential. We never share your details.",
-    "successTitle": "Thank you, we'll be in touch.",
-    "successBody": "Our care team will call within 24 hours from a Kolkata number. If urgent, you can also call us at +91 98310 95626.",
-    "successClose": "Close",
-    "close": "Close dialog",
-    "errorRequired": "Please fill in all fields and accept the terms.",
-    "errorPhone": "Please enter a valid 10-digit mobile number.",
-    "errorEmail": "Please enter a valid email address."
-  },
-  "heroV4": {
-    "eyebrow": "Est. 1995 · Kolkata",
-    "headline": "Personal fertility care, since 1995.",
-    "tagline": "Trusted IVF and gynaecology in Kolkata, led by FRCOG-qualified specialists.",
-    "searchPlaceholder": "Find a doctor or treatment…",
-    "searchAria": "Search for a doctor or treatment",
-    "searchCta": "Search",
-    "imageAlt": "A mother kissing her newborn baby — patient photograph used with consent.",
-    "ctas": {
-      "book": "Book Appointment",
-      "findDoctor": "Find a Doctor",
-      "exploreTreatments": "Explore Treatments"
-    }
-  },
-  "specialtyPanel": {
-    "title": "Areas of Expertise",
-    "subtitle": "Family-led fertility & gynaecology care for 30+ years",
-    "scrollUpAria": "Scroll up specialty list",
-    "scrollDownAria": "Scroll down specialty list",
-    "knowMore": "Know More",
-    "items": {
-      "ivf": {
-        "name": "IVF",
-        "headline": "12,400+ IVF cycles, since 1995",
-        "blurb": "In vitro fertilisation across the full age range — stimulation, retrieval, fertilisation, embryo transfer. The cornerstone treatment, refined over three decades.",
-        "imageAlt": "An IVF consultation at Abha Surgy Centre, Kolkata."
-      },
-      "icsi": {
-        "name": "ICSI",
-        "headline": "Microinjection where it matters",
-        "blurb": "Intracytoplasmic sperm injection for male-factor infertility and unexplained fertilisation failure. Performed in-house by senior embryologists.",
-        "imageAlt": "An ICSI procedure under the microscope."
-      },
-      "iui": {
-        "name": "IUI",
-        "headline": "A measured first step",
-        "blurb": "Intrauterine insemination for selected couples with a clear indication — when IVF is not yet warranted but timing and concentration matter.",
-        "imageAlt": "An IUI consultation at Abha Surgy Centre."
-      },
-      "egg-freezing": {
-        "name": "Egg Freezing",
-        "headline": "Vitrification, on your timeline",
-        "blurb": "Oocyte cryopreservation for medical reasons or to preserve fertility for the future. We counsel honestly about success rates by age at freezing.",
-        "imageAlt": "Egg-freezing laboratory at Abha Surgy Centre."
-      },
-      "recurrent-pregnancy-loss": {
-        "name": "Recurrent Loss",
-        "headline": "A structured investigation",
-        "blurb": "A six-week diagnostic pathway for couples after two or more pregnancy losses — endocrine, genetic, immunological and uterine factors examined.",
-        "imageAlt": "A consultation room at Abha Surgy Centre."
-      },
-      "male-infertility": {
-        "name": "Male Infertility",
-        "headline": "Beyond the semen analysis",
-        "blurb": "Diagnostic semen analysis, hormonal workup, sperm DNA fragmentation, and surgical sperm retrieval where indicated. Andrology done in-house.",
-        "imageAlt": "Andrology lab at Abha Surgy Centre."
-      },
-      "pcos": {
-        "name": "PCOS",
-        "headline": "A long-term plan",
-        "blurb": "Polycystic ovary syndrome management — ovulation induction, metabolic support, and life-stage planning. We treat the syndrome, not just the cycle.",
-        "imageAlt": "A PCOS consultation at Abha Surgy Centre."
-      },
-      "endometriosis": {
-        "name": "Endometriosis",
-        "headline": "Medical and surgical",
-        "blurb": "Comprehensive management of endometriosis with fertility preservation in mind — diagnostic laparoscopy, hormonal therapy, and IVF where appropriate.",
-        "imageAlt": "An endometriosis consultation."
-      }
-    }
-  },
-  "trustStrip": {
-    "eyebrow": "Accreditations · Press · Network",
-    "labels": {
-      "nabh": "Accredited hospital",
-      "frcog": "Royal College, UK",
-      "toi": "Featured 2023",
-      "abp": "Doc Talks 2024",
-      "indira": "Family network",
-      "established": "Trusted since 1995"
-    }
-  },
-  "specialtyHub": {
-    "eyebrow": "Specialties · Centres of excellence",
-    "title": "Fertility care, every step.",
-    "subtitle": "From a first consultation through to a confirmed pregnancy, eight specialty pathways — each led by a consultant team.",
-    "viewAll": "All treatments",
-    "read": "Read",
-    "items": {
-      "ivf": {
-        "name": "IVF",
-        "description": "In vitro fertilisation, the cornerstone treatment. Stimulation, retrieval, fertilisation, transfer."
-      },
-      "icsi": {
-        "name": "ICSI",
-        "description": "Intracytoplasmic sperm injection for male-factor infertility and unexplained fertilisation failure."
-      },
-      "iui": {
-        "name": "IUI",
-        "description": "Intrauterine insemination — a less invasive first-line approach for selected couples."
-      },
-      "egg-freezing": {
-        "name": "Egg freezing",
-        "description": "Vitrification of oocytes for medical reasons or to preserve fertility for the future."
-      },
-      "recurrent-pregnancy-loss": {
-        "name": "Recurrent pregnancy loss",
-        "description": "A structured investigation pathway for couples who have experienced two or more pregnancy losses."
-      },
-      "male-infertility": {
-        "name": "Male infertility",
-        "description": "Diagnostic semen analysis, hormonal workup, and ICSI or surgical sperm retrieval where indicated."
-      },
-      "pcos": {
-        "name": "PCOS",
-        "description": "Polycystic ovary syndrome care — long-term management, ovulation induction, and metabolic support."
-      },
-      "endometriosis": {
-        "name": "Endometriosis",
-        "description": "Medical and surgical management of endometriosis with fertility preservation in mind."
-      }
-    }
-  },
-  "findDoctor": {
-    "eyebrow": "Our consultants",
-    "title": "Find a doctor.",
-    "subtitle": "Five consultants across two centres. Filter by specialty, centre, or search by name.",
-    "filters": {
-      "searchPlaceholder": "Search by name…",
-      "specialty": "Specialty",
-      "centre": "Centre",
-      "search": "Search",
-      "specialties": {
-        "reproductiveMedicine": "Reproductive medicine",
-        "gynaecology": "Gynaecology",
-        "embryology": "Embryology",
-        "andrology": "Andrology"
-      }
-    },
-    "countNote": "Showing 4 of 5 consultants",
-    "viewAll": "View all doctors"
-  },
-  "ourCentres": {
-    "eyebrow": "Our centres",
-    "title": "Two centres in Kolkata.",
-    "hours": "Mon–Sat · 09:00–19:00 IST",
-    "viewCentre": "View centre",
-    "openInMaps": "Open in maps",
-    "mapHeadline": "Quietly trusted by families across India and beyond.",
-    "mapCountLabel": "Patients from",
-    "mapCountNumber": "20",
-    "mapCountSuffix": "cities & towns",
-    "mapHubLabel": "Kolkata"
-  },
-  "statsStrip": {
-    "eyebrow": "By the numbers",
-    "headline": "Honest numbers. Audited cycle by cycle.",
-    "lede": "We publish age-stratified outcomes from our own audited records — no rounding up, no bundled packages, no marketing-driven claims. Every figure here can be defended in a second opinion.",
-    "readMethodology": "Read our methodology",
-    "labels": {
-      "years": "Years of practice",
-      "pregnancies": "Successful pregnancies",
-      "centres": "Centres in Kolkata",
-      "rate": "Clinical pregnancy rate"
-    },
-    "captions": {
-      "years": "Continuous practice in Kolkata since 1995.",
-      "pregnancies": "Across IVF, IUI and ICSI cycles.",
-      "centres": "Behala and Rash Behari, under one team.",
-      "rate": "Per cycle, ages 30–34, last 1,200 cycles."
-    }
-  },
-  "journeyV3": {
-    "eyebrow": "What to expect",
-    "title": "A typical patient journey.",
-    "subtitle": "Six steps from your first call to a positive pregnancy test. The timeline varies by individual; this is the median for an IVF cycle.",
-    "steps": {
-      "consultation": {
-        "title": "Initial consultation",
-        "description": "A 45-minute appointment with one of our consultants. We discuss your history, review any prior investigations, and outline what comes next. No tests are ordered today.",
-        "duration": "Week 1 · 45 min",
-        "tip": "Welcome ✓"
-      },
-      "investigations": {
-        "title": "Investigations",
-        "description": "Hormone panel, ultrasound assessment of ovarian reserve, semen analysis where relevant, and any additional testing your consultant has flagged. Results are reviewed together.",
-        "duration": "Week 2–3",
-        "tip": "Reports ready"
-      },
-      "plan": {
-        "title": "Treatment plan",
-        "description": "We present a written treatment plan with the recommended protocol, expected timeline, and itemised cost. You decide whether to proceed.",
-        "duration": "Week 3 · 30 min",
-        "tip": "Plan confirmed"
-      },
-      "treatment": {
-        "title": "Ovarian stimulation",
-        "description": "10–12 days of daily injections under monitored ultrasound and bloodwork. The clinical team will be in touch every other day at minimum.",
-        "duration": "Days 1–12",
-        "tip": "Stimulation begins"
-      },
-      "transfer": {
-        "title": "Retrieval, fertilisation, transfer",
-        "description": "Oocyte retrieval under sedation, fertilisation in the laboratory (IVF or ICSI), and embryo transfer either fresh or after vitrification.",
-        "duration": "Days 13–18",
-        "tip": "Sperm meets egg"
-      },
-      "followUp": {
-        "title": "Beta hCG and follow-up",
-        "description": "A blood test 12 days after transfer confirms pregnancy. Your consultant remains the point of contact through the first trimester and the handover to obstetrics.",
-        "duration": "Week 4 onwards",
-        "tip": "Baby is on the way"
-      }
-    }
-  },
-  "successStories": {
-    "eyebrow": "Patient stories",
-    "title": "Three families, three pathways.",
-    "viewAll": "View all 24 stories",
-    "items": {
-      "0": {
-        "headline": "After 11 years and two miscarriages — a daughter.",
-        "quote": "We had been to three centres before Abha. Dr Mitra was the first to sit down for an hour, look at all our reports together, and tell us the truth — that ICSI was the right next step. Our daughter Ira was born in March 2024.",
-        "author": "Anuradha & Soumik · Kolkata",
-        "imageAlt": "A family of three at home, after a successful IVF cycle at Abha Surgy Centre."
-      },
-      "1": {
-        "headline": "One cycle, one transfer, twins.",
-        "quote": "I was 36 and the AMH report was alarming. The plan was clear from day one, the cost was on paper before we started, and we got our twin pregnancy on the first transfer. The whole thing took 14 weeks.",
-        "author": "Riya · Howrah",
-        "imageAlt": "A patient holding her twin newborns after IVF at Abha Surgy Centre."
-      },
-      "2": {
-        "headline": "FET after the second IVF cycle — our son.",
-        "quote": "The first cycle didn't take. The second produced two embryos, one of which we transferred frozen six months later after a hysteroscopy. Our son was born in September 2024.",
-        "author": "Manjusha & Ranjit · Dum Dum",
-        "imageAlt": "A father holding his newborn son after a successful frozen embryo transfer."
-      }
-    }
-  },
-  "whyAbhaTiles": {
-    "title": "Why Choose Abha?",
-    "subtitle": "Where care, credentials and outcomes meet — every day.",
-    "items": {
-      "frcog": {
-        "title": "FRCOG, UK",
-        "description": "Royal College of Obstetricians & Gynaecologists, London"
-      },
-      "nabh": {
-        "title": "NABH Accredited",
-        "description": "India's recognised hospital quality norms"
-      },
-      "indira": {
-        "title": "Indira IVF Family",
-        "description": "India's largest dedicated IVF network"
-      },
-      "established": {
-        "title": "Est. 1995",
-        "description": "Three decades of family-led practice"
-      },
-      "pregnancies": {
-        "label": "Successful pregnancies"
-      },
-      "cycles": {
-        "label": "Cycles analysed for our reported outcomes"
-      },
-      "rate": {
-        "label": "Clinical pregnancy rate (ages 30–34)"
-      },
-      "years": {
-        "label": "Years of practice in Kolkata"
-      }
-    }
-  },
-  "blogTeaser": {
-    "eyebrow": "From the practice",
-    "title": "Writing that helps you decide.",
-    "subtitle": "Articles by our consultants on what the evidence actually says.",
-    "viewAll": "All articles",
-    "read": "Read",
-    "minRead": "min read",
-    "categories": {
-      "ivf": "IVF",
-      "infertility": "Infertility",
-      "pcos": "PCOS"
-    },
-    "posts": {
-      "types-of-infertility": {
-        "title": "The four common types of infertility — and what each one means for treatment.",
-        "excerpt": "Primary, secondary, unexplained, and combined infertility. A guide to what your consultant is actually classifying when they use these terms."
-      },
-      "ivf-success-factors": {
-        "title": "Six factors that quietly determine an IVF cycle's outcome.",
-        "excerpt": "Age, AMH, sperm parameters, endometrial receptivity, embryo quality, and the lab. We explain how each one shifts the probability."
-      },
-      "pcos-fertility": {
-        "title": "PCOS and fertility — three things the literature is now clear on.",
-        "excerpt": "What ovulation induction can and cannot do for women with PCOS, and why the long-term metabolic view matters."
-      }
-    }
-  },
-  "faqTeaser": {
-    "eyebrow": "Frequently asked",
-    "title": "Questions, answered plainly.",
-    "subtitle": "If your question isn't here, the full FAQ page covers 40+ more — or call us and we'll talk it through.",
-    "viewAll": "Full FAQ",
-    "items": {
-      "whatIsIvf": {
-        "question": "What exactly happens during an IVF cycle?",
-        "answer": "An IVF cycle has four phases: ovarian stimulation (10–12 days of injections), oocyte retrieval under sedation, fertilisation in the laboratory, and embryo transfer either fresh or after vitrification. The clinical timeline is roughly 4 weeks; the wait to a positive test takes a further 12 days."
-      },
-      "successRates": {
-        "question": "What is the actual success rate at Abha?",
-        "answer": "Our clinical pregnancy rate across 12,400+ cycles is 68% for women aged 30–34, falling to 38% at 38–40 and 18% at 41+. The full breakdown by age band, treatment, and number of embryos transferred is published on the Success Rates page."
-      },
-      "cost": {
-        "question": "How much does a cycle cost?",
-        "answer": "A standard IVF cycle is in the range of ₹1.55–1.85 lakh including stimulation, retrieval, fertilisation, transfer, and a single follow-up. ICSI, PGT-A, and vitrification are separate line items. You receive the itemised quote in writing before any payment."
-      },
-      "timeline": {
-        "question": "How long will the whole process take?",
-        "answer": "From the first consultation to a beta hCG result is typically 6–10 weeks for a fresh cycle. A frozen embryo transfer adds 4–8 weeks after the egg-retrieval cycle. We plan around school holidays, travel, and work commitments wherever possible."
-      },
-      "ageLimits": {
-        "question": "Is there an age limit for IVF?",
-        "answer": "We treat women up to 45 with their own oocytes and up to 50 with donor oocytes. The clinical decision depends on ovarian reserve (AMH, antral follicle count), uterine health, and a full medical assessment — age alone is rarely the deciding factor."
-      },
-      "insurance": {
-        "question": "Is IVF covered by insurance?",
-        "answer": "Most Indian private health policies do not yet cover IVF, though some employer-sponsored plans do, and a few standalone fertility-specific policies have come to market in the past two years. We will help you check your specific policy and provide all documentation."
-      }
-    }
-  },
-  "bangladeshStrip": {
-    "eyebrow": "International patients",
-    "title": "We see a steady stream of patients from Bangladesh.",
-    "description": "Visa coordination, accommodation guidance near both centres, dedicated case manager for the duration of your stay, and remote follow-up after you return home. Consultations available on WhatsApp.",
-    "contactLabel": "Bangladesh helpline",
-    "learnMore": "Read more"
-  },
-  "ctaBand": {
-    "eyebrow": "Ready to talk?",
-    "title": "Book a 45-minute consultation. We'll do the rest.",
-    "subtitle": "No tests are ordered at the first visit. You leave with a written assessment and a clear plan if you want one — and nothing else.",
-    "primaryCta": "Book a consultation",
-    "whatsappCta": "WhatsApp",
-    "orCall": "or call"
+    "whatsappAria": "Chat with us on WhatsApp"
   }
 }

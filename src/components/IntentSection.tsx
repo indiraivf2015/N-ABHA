@@ -44,7 +44,7 @@ const IntentSection = () => {
               <p className="font-body text-sm text-muted-foreground leading-relaxed mb-4">{t(`cards.${card.key}.copy`)}</p>
               <a
                 href="#consult"
-                className="inline-flex items-center gap-1 font-body text-sm font-semibold text-primary hover:text-brand-pink transition-colors"
+                className="inline-flex items-center gap-1 font-body text-sm font-semibold text-primary hover:text-primary-light transition-colors"
               >
                 {t(`cards.${card.key}.cta`)} <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
               </a>

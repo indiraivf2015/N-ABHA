@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { useBookConsultation } from "@/components/BookConsultationProvider";
 
 const CATEGORY_KEYS = ["process", "cost", "painSafety", "emotional", "male", "about"] as const;
 const Q_KEYS = ["q1", "q2", "q3", "q4", "q5", "q6", "q7", "q8", "q9", "q10"] as const;
@@ -11,7 +10,6 @@ const Q_KEYS = ["q1", "q2", "q3", "q4", "q5", "q6", "q7", "q8", "q9", "q10"] as 
 const FaqSection = () => {
   const t = useTranslations("faq");
   const [activeTab, setActiveTab] = useState<(typeof CATEGORY_KEYS)[number]>(CATEGORY_KEYS[0]);
-  const { open: openBookDialog } = useBookConsultation();
 
   return (
     <section id="faq" className="py-10 lg:py-14 bg-muted/30">
@@ -55,13 +53,9 @@ const FaqSection = () => {
               </AccordionTrigger>
               <AccordionContent className="font-body text-muted-foreground text-sm leading-relaxed pb-5">
                 {t(`${activeTab}.${qKey}.a`)}
-                <button
-                  type="button"
-                  onClick={openBookDialog}
-                  className="block mt-3 text-primary font-semibold text-sm hover:text-brand-pink transition-colors text-left"
-                >
+                <a href="#consult" className="block mt-3 text-primary font-semibold text-sm hover:text-primary-light transition-colors">
                   {t("bookCta")}
-                </button>
+                </a>
               </AccordionContent>
             </AccordionItem>
           ))}

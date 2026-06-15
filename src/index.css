@@ -2,138 +2,103 @@
 @tailwind components;
 @tailwind utilities;
 
-/*
-  Tokens for a Narayana-style clinical institutional look:
-  white paper, deep-navy ink, sky-blue accents, slate body text,
-  cool-grey hairlines. Variable names match the previous theme so
-  shadcn primitives and other-route components inherit the new
-  palette automatically; the homepage components use these tokens
-  directly via Tailwind utilities.
-*/
-
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 218 51% 11%;
+    --background: 34 33% 98%;
+    --foreground: 240 20% 14%;
 
     --card: 0 0% 100%;
-    --card-foreground: 218 51% 11%;
+    --card-foreground: 240 20% 14%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 218 51% 11%;
+    --popover-foreground: 240 20% 14%;
 
-    --primary: 218 73% 20%;
+    --primary: 340 75% 47%;
     --primary-foreground: 0 0% 100%;
-    --primary-light: 213 67% 51%;
-    --primary-pale: 213 60% 95%;
+    --primary-light: 340 75% 57%;
+    --primary-pale: 340 70% 95%;
 
-    /* Brand pink — single source of truth for the magenta accent
-       (logo + Hero CTAs + Navbar hovers + journey ring). Matches the
-       hex #E0156F used historically across the codebase. */
-    --brand-pink: 333 83% 48%;          /* #E0156F */
-    --brand-pink-deep: 333 83% 38%;     /* #B91059 — for gradients */
-    --brand-pink-foreground: 0 0% 100%;
-    --brand-pink-pale: 333 80% 96%;
+    --secondary: 240 33% 14%;
+    --secondary-foreground: 0 0% 100%;
 
-    --secondary: 218 51% 11%;
-    --secondary-foreground: 213 24% 96%;
+    --muted: 220 14% 96%;
+    --muted-foreground: 215 16% 47%;
 
-    --muted: 213 24% 96%;
-    --muted-foreground: 217 19% 35%;
-
-    --accent: 213 67% 51%;
+    --accent: 340 75% 47%;
     --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 73% 41%;
+    --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 215 20% 89%;
-    --input: 215 20% 89%;
-    --ring: 213 67% 51%;
+    --border: 214 20% 89%;
+    --input: 214 20% 89%;
+    --ring: 340 75% 47%;
 
-    --radius: 6px;
+    --radius: 1rem;
 
-    --success: 142 68% 29%;
+    --success: 152 44% 48%;
     --success-foreground: 0 0% 100%;
 
-    --gold: 38 75% 45%;
-    --gold-pale: 38 60% 94%;
+    --gold: 43 50% 54%;
+    --gold-pale: 43 60% 95%;
 
-    --cream: 213 24% 96%;
+    --cream: 34 33% 98%;
     --warm-white: 0 0% 100%;
-    --slate-text: 217 19% 35%;
-    --red-accent: 0 73% 41%;
-    --red-pale: 0 60% 96%;
-    --green-wa: 142 65% 38%;
+    --slate-text: 215 19% 35%;
+    --red-accent: 4 59% 46%;
+    --red-pale: 4 70% 96%;
+    --green-wa: 142 70% 45%;
 
-    --ink: 218 51% 11%;
-    --navy: 218 73% 20%;
-    --sky: 213 67% 51%;
-    --slate: 217 19% 35%;
-    --hairline: 215 20% 89%;
-
-    --sidebar-background: 0 0% 100%;
-    --sidebar-foreground: 218 51% 18%;
-    --sidebar-primary: 218 73% 20%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 213 24% 96%;
-    --sidebar-accent-foreground: 218 51% 11%;
-    --sidebar-border: 215 20% 89%;
-    --sidebar-ring: 213 67% 51%;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
   }
 
   .dark {
-    --background: 218 45% 7%;
-    --foreground: 213 24% 92%;
+    --background: 216 28% 7%;
+    --foreground: 213 15% 82%;
 
-    --card: 218 45% 10%;
-    --card-foreground: 213 24% 92%;
+    --card: 215 25% 11%;
+    --card-foreground: 213 15% 82%;
 
-    --popover: 218 45% 10%;
-    --popover-foreground: 213 24% 92%;
+    --popover: 215 25% 11%;
+    --popover-foreground: 213 15% 82%;
 
-    --primary: 213 67% 56%;
-    --primary-foreground: 218 45% 7%;
-    --primary-light: 213 67% 65%;
-    --primary-pale: 218 45% 14%;
+    --primary: 340 75% 52%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 340 75% 62%;
+    --primary-pale: 340 40% 18%;
 
-    /* Brand pink — slightly brighter in dark mode for legibility. */
-    --brand-pink: 333 84% 60%;
-    --brand-pink-deep: 333 83% 45%;
-    --brand-pink-foreground: 218 45% 7%;
-    --brand-pink-pale: 333 30% 18%;
+    --secondary: 215 25% 15%;
+    --secondary-foreground: 213 15% 82%;
 
-    --secondary: 218 45% 12%;
-    --secondary-foreground: 213 24% 92%;
+    --muted: 215 20% 16%;
+    --muted-foreground: 215 10% 55%;
 
-    --muted: 218 30% 14%;
-    --muted-foreground: 213 16% 65%;
+    --accent: 340 75% 52%;
+    --accent-foreground: 0 0% 100%;
 
-    --accent: 213 67% 56%;
-    --accent-foreground: 218 45% 7%;
+    --destructive: 0 63% 50%;
+    --destructive-foreground: 0 0% 100%;
 
-    --destructive: 0 65% 50%;
-    --destructive-foreground: 213 24% 96%;
+    --border: 215 20% 18%;
+    --input: 215 20% 18%;
+    --ring: 340 75% 52%;
 
-    --border: 218 30% 18%;
-    --input: 218 30% 18%;
-    --ring: 213 67% 56%;
+    --gold: 43 50% 54%;
+    --gold-pale: 43 30% 15%;
 
-    --gold: 38 75% 55%;
-    --gold-pale: 218 30% 14%;
-
-    --cream: 218 45% 10%;
-    --warm-white: 218 45% 10%;
-    --slate-text: 213 16% 70%;
-    --red-accent: 0 65% 55%;
-    --red-pale: 218 30% 14%;
-    --green-wa: 142 50% 50%;
-
-    --ink: 213 24% 92%;
-    --navy: 213 67% 56%;
-    --sky: 213 67% 65%;
-    --slate: 213 16% 65%;
-    --hairline: 218 30% 18%;
+    --cream: 216 28% 7%;
+    --warm-white: 215 25% 11%;
+    --slate-text: 213 15% 65%;
+    --red-accent: 4 59% 50%;
+    --red-pale: 4 30% 15%;
+    --green-wa: 142 70% 45%;
   }
 }
 
@@ -148,93 +113,60 @@
   body {
     @apply bg-background text-foreground antialiased;
     font-family: var(--font-body), 'Inter', system-ui, -apple-system, sans-serif;
-    font-feature-settings: "ss01", "cv11", "tnum";
+    font-feature-settings: "ss01", "cv11";
   }
   h1, h2, h3, h4, h5, h6 {
-    font-family: var(--font-display), 'Inter', system-ui, -apple-system, sans-serif;
-    letter-spacing: -0.015em;
+    font-family: var(--font-display), 'Manrope', system-ui, -apple-system, sans-serif;
+    letter-spacing: -0.02em;
     text-wrap: balance;
-    font-weight: 600;
   }
 }
 
 @layer utilities {
   .font-display {
-    font-family: var(--font-display), 'Inter', system-ui, sans-serif;
-    letter-spacing: -0.015em;
+    font-family: var(--font-display), 'Manrope', system-ui, sans-serif;
+    letter-spacing: -0.02em;
   }
   .font-body {
     font-family: var(--font-body), 'Inter', system-ui, sans-serif;
   }
   .font-sans-display {
-    font-family: var(--font-display), 'Inter', system-ui, sans-serif;
+    font-family: var(--font-display), 'Manrope', system-ui, sans-serif;
   }
-  .font-mono {
-    font-family: var(--font-mono), 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-    font-feature-settings: "tnum";
-  }
-
-  /* Crisp clinical shadows. Names preserved for inherited components. */
   .shadow-soft {
-    box-shadow: 0 1px 2px hsl(218 51% 11% / 0.06);
+    box-shadow: 0 4px 24px rgba(0,0,0,0.07);
   }
   .shadow-card {
-    box-shadow: 0 1px 3px hsl(218 51% 11% / 0.08), 0 4px 12px -6px hsl(218 51% 11% / 0.08);
+    box-shadow: 0 8px 40px rgba(0,0,0,0.10);
   }
   .shadow-soft-lg {
-    box-shadow: 0 1px 3px hsl(218 51% 11% / 0.08), 0 6px 18px -8px hsl(218 51% 11% / 0.10);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.03), 0 12px 28px rgba(0,0,0,0.06);
   }
   .shadow-soft-xl {
-    box-shadow: 0 1px 3px hsl(218 51% 11% / 0.08), 0 12px 28px -12px hsl(218 51% 11% / 0.14);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.04), 0 24px 48px rgba(0,0,0,0.08);
   }
   .glow-primary {
-    box-shadow: 0 0 0 1px hsl(213 67% 51% / 0.4);
-  }
-
-  .small-caps {
-    font-variant: small-caps;
-    letter-spacing: 0.14em;
-    text-transform: lowercase;
-    font-feature-settings: "smcp", "c2sc";
-  }
-  .tracking-clinical {
-    letter-spacing: 0.16em;
-  }
-  .hairline {
-    border-color: hsl(215 20% 89%);
-  }
-  .clinical-band {
-    background-color: hsl(213 24% 96%);
-    border-top: 1px solid hsl(215 20% 89%);
-    border-bottom: 1px solid hsl(215 20% 89%);
-  }
-  .data-figure {
-    font-family: var(--font-mono), 'IBM Plex Mono', ui-monospace, monospace;
-    font-feature-settings: "tnum";
-    font-variant-numeric: tabular-nums;
-    letter-spacing: -0.01em;
+    box-shadow: 0 0 24px -4px hsl(var(--primary) / 0.25);
   }
 }
 
+/* Skip to content */
 .skip-link {
   @apply sr-only focus:not-sr-only focus:absolute focus:top-0 focus:left-0 focus:z-[9999] focus:bg-primary focus:text-primary-foreground focus:px-4 focus:py-2;
 }
 
 @keyframes float-up {
-  from { opacity: 0; transform: translateY(12px); }
+  from { opacity: 0; transform: translateY(24px); }
   to { opacity: 1; transform: translateY(0); }
 }
 
 @keyframes heartbeat {
-  0%, 70%, 100% { transform: scale(1); }
-  14% { transform: scale(1.22); }
-  28% { transform: scale(1); }
-  42% { transform: scale(1.14); }
-  56% { transform: scale(1); }
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
 }
 
 @keyframes pulse-green {
-  0% { box-shadow: 0 0 0 0 hsl(142 65% 38% / 0.5); }
+  0% { box-shadow: 0 0 0 0 rgba(37,211,102,0.5); }
   100% { box-shadow: 0 0 0 14px transparent; }
 }
 
@@ -249,248 +181,12 @@
 }
 
 @keyframes count-up {
-  from { opacity: 0; transform: translateY(4px); }
+  from { opacity: 0; transform: translateY(8px); }
   to { opacity: 1; transform: translateY(0); }
-}
-
-@keyframes fade-in-soft {
-  from { opacity: 0; transform: translateY(6px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-@keyframes journey-progress {
-  from { transform: scaleX(0); }
-  to { transform: scaleX(1); }
-}
-
-@keyframes journey-slide-in {
-  from { opacity: 0; transform: translateY(14px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-@keyframes journey-flow {
-  from { stroke-dashoffset: 0; }
-  to { stroke-dashoffset: -400; }
-}
-
-@keyframes journey-pulse-ring {
-  0% { transform: scale(0.9); opacity: 0.55; }
-  100% { transform: scale(1.8); opacity: 0; }
-}
-
-@keyframes journey-float {
-  0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-6px); }
-}
-
-@keyframes journey-dust {
-  0% { transform: translateY(0) translateX(0); opacity: 0; }
-  10% { opacity: 0.55; }
-  90% { opacity: 0.55; }
-  100% { transform: translateY(-40px) translateX(8px); opacity: 0; }
-}
-
-@keyframes sperm-tail-wiggle {
-  0%, 100% { transform: rotate(-3deg); }
-  50% { transform: rotate(3deg); }
-}
-
-@keyframes orb-arrive-bounce {
-  0% { transform: scale(0.85); }
-  50% { transform: scale(1.08); }
-  100% { transform: scale(1); }
-}
-
-@keyframes sperm-spawn-in {
-  0%   { opacity: 0; transform: scale(0.45) translateX(-60px); }
-  35%  { opacity: 0.5; transform: scale(0.75) translateX(-28px); }
-  70%  { opacity: 1; transform: scale(1.08) translateX(-4px); }
-  100% { opacity: 1; transform: scale(1) translateX(0); }
-}
-
-@keyframes sperm-fade-out {
-  0%   { opacity: 1; transform: scale(1) translateY(0); }
-  60%  { opacity: 0.4; transform: scale(0.65) translateY(-6px); }
-  100% { opacity: 0; transform: scale(0.35) translateY(-14px); }
-}
-
-@keyframes journey-celebrate {
-  0%   { opacity: 0; transform: translate(-50%, 0) scale(0.4); }
-  18%  { opacity: 1; transform: translate(-50%, -40px) scale(1); }
-  100% { opacity: 0; transform: translate(-50%, -110px) scale(0.7); }
-}
-
-@keyframes journey-tip-rise {
-  0%   { opacity: 0; transform: translate(-50%, 8px) scale(0.85); }
-  18%  { opacity: 1; transform: translate(-50%, -10px) scale(1); }
-  70%  { opacity: 1; transform: translate(-50%, -18px) scale(1); }
-  100% { opacity: 0; transform: translate(-50%, -44px) scale(0.95); }
-}
-
-@keyframes journey-orb-ring-pulse {
-  0%   { transform: scale(1); opacity: 0.85; }
-  100% { transform: scale(1.18); opacity: 0; }
-}
-
-@keyframes orb-final-rainbow {
-  0%   { filter: hue-rotate(0deg); }
-  100% { filter: hue-rotate(360deg); }
-}
-
-@keyframes orb-icon-pulse {
-  0%, 100% { transform: scale(1); }
-  50%      { transform: scale(1.12); }
-}
-
-/* ── Centre-reach map animations ───────────────────────────────────────── */
-/* Draw an arc in, hold briefly, fade and reset. Each arc is staggered. */
-@keyframes centre-arc-draw {
-  0%   { stroke-dashoffset: 600; opacity: 0; }
-  20%  { opacity: 1; }
-  70%  { stroke-dashoffset: 0; opacity: 1; }
-  90%  { stroke-dashoffset: 0; opacity: 0; }
-  100% { stroke-dashoffset: -600; opacity: 0; }
-}
-
-/* Subtle pulse for each destination city dot */
-@keyframes centre-city-pulse {
-  0%, 100% { transform: scale(1); opacity: 0.85; }
-  50%      { transform: scale(1.6); opacity: 1; }
-}
-
-/* Stronger pulse for the Kolkata hub */
-@keyframes centre-hub-pulse {
-  0%   { transform: scale(1);   opacity: 0.55; }
-  100% { transform: scale(2.6); opacity: 0; }
-}
-
-/* Slow ambient breathing on the dot pattern */
-@keyframes centre-dots-breathe {
-  0%, 100% { opacity: 0.95; }
-  50%      { opacity: 0.7; }
 }
 
 @layer utilities {
-  .animate-fade-in-soft {
-    animation: fade-in-soft 400ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
-  }
-
-  .animate-heartbeat {
-    animation: heartbeat 1.6s ease-in-out infinite;
-    transform-origin: center;
-    will-change: transform;
-  }
-
-  .animate-journey-progress {
-    transform-origin: left center;
-    animation: journey-progress linear forwards;
-  }
-
-  .animate-journey-slide-in {
-    animation: journey-slide-in 450ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
-  }
-
-  .animate-journey-pulse-ring {
-    animation: journey-pulse-ring 2.4s ease-out infinite;
-    transform-origin: center;
-    will-change: transform, opacity;
-  }
-
-  .animate-journey-float {
-    animation: journey-float 4s ease-in-out infinite;
-    will-change: transform;
-  }
-
-  .animate-journey-dust {
-    animation: journey-dust 5s ease-in-out infinite;
-    will-change: transform, opacity;
-  }
-
-  .animate-sperm-tail-wiggle {
-    animation: sperm-tail-wiggle 0.35s ease-in-out infinite;
-    transform-origin: right center;
-    will-change: transform;
-  }
-
-  .animate-orb-arrive-bounce {
-    animation: orb-arrive-bounce 600ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
-  }
-
-  .animate-sperm-spawn-in {
-    animation: sperm-spawn-in 1000ms cubic-bezier(0.22, 0.9, 0.36, 1) both;
-    transform-origin: right center;
-    will-change: opacity, transform;
-  }
-
-  .animate-sperm-fade-out {
-    animation: sperm-fade-out 700ms ease-out both;
-    transform-origin: right center;
-    will-change: opacity, transform;
-  }
-
-  .animate-journey-celebrate {
-    animation: journey-celebrate 1.9s ease-out both;
-    will-change: opacity, transform;
-  }
-
-  .animate-journey-tip-rise {
-    animation: journey-tip-rise 2.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
-    will-change: opacity, transform;
-  }
-
-  .animate-journey-orb-ring-pulse {
-    animation: journey-orb-ring-pulse 1.8s ease-out infinite;
-    transform-origin: center;
-    will-change: transform, opacity;
-  }
-
-  .animate-orb-icon-pulse {
-    animation: orb-icon-pulse 1.6s ease-in-out infinite;
-    transform-origin: center;
-    will-change: transform;
-  }
-
-  .animate-centre-arc-draw {
-    animation: centre-arc-draw 4.5s ease-in-out infinite;
-    will-change: stroke-dashoffset, opacity;
-  }
-
-  .animate-centre-city-pulse {
-    animation: centre-city-pulse 2.6s ease-in-out infinite;
-    transform-origin: center;
-    transform-box: fill-box;
-    will-change: transform, opacity;
-  }
-
-  .animate-centre-hub-pulse {
-    animation: centre-hub-pulse 2.4s ease-out infinite;
-    transform-origin: center;
-    transform-box: fill-box;
-    will-change: transform, opacity;
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .animate-heartbeat,
-    .animate-journey-progress,
-    .animate-journey-slide-in,
-    .animate-journey-pulse-ring,
-    .animate-journey-float,
-    .animate-journey-dust,
-    .animate-sperm-tail-wiggle,
-    .animate-orb-arrive-bounce,
-    .animate-sperm-spawn-in,
-    .animate-sperm-fade-out,
-    .animate-journey-celebrate,
-    .animate-journey-tip-rise,
-    .animate-journey-orb-ring-pulse,
-    .animate-orb-icon-pulse,
-    .animate-centre-arc-draw,
-    .animate-centre-city-pulse,
-    .animate-centre-hub-pulse {
-      animation: none;
-    }
-  }
-
+  /* CSS scroll-snap content shelves: mobile-first, manual control only */
   .snap-shelf {
     display: flex;
     gap: 1rem;
@@ -502,6 +198,10 @@
     scroll-padding-inline: 1rem;
     padding-inline: 1rem;
     padding-bottom: 0.5rem;
+    /* When the shelf isn't overflowing (e.g. a filter leaves a single card),
+       centre the items. `safe` falls back to flex-start when overflowing so
+       the first card never gets clipped off-screen and the user can still
+       scroll to reach every card. */
     justify-content: safe center;
   }
   .snap-shelf > * {
@@ -516,8 +216,9 @@
     display: none;
   }
 
+  /* Reserve space for the mobile sticky action bar so content never sits under it. */
   .has-mobile-bar {
-    padding-bottom: calc(92px + env(safe-area-inset-bottom));
+    padding-bottom: calc(72px + env(safe-area-inset-bottom));
   }
   @media (min-width: 1024px) {
     .has-mobile-bar {
@@ -526,6 +227,8 @@
   }
 }
 
+/* Respect users who ask for reduced motion: disable autoplay-style animations
+   and snap smoothness, but keep functional scrolling. */
 @media (prefers-reduced-motion: reduce) {
   .snap-shelf {
     scroll-behavior: auto;
@@ -538,36 +241,4 @@
     transition-duration: 0.001ms !important;
     scroll-behavior: auto !important;
   }
-}
-
-/* ── Leaflet polish ────────────────────────────────────────────────────────
- * The centre cards use Leaflet (light Carto tiles). Default Leaflet chrome
- * is utilitarian; the rules below keep the required OSM/CARTO attribution
- * (legally mandatory) but render it as a tiny, low-contrast micro-pill so
- * the map surface reads as minimal.
- */
-.leaflet-container {
-  font-family: inherit;
-  background: hsl(var(--muted));
-}
-.leaflet-container .leaflet-control-attribution {
-  background: rgba(255, 255, 255, 0.78);
-  backdrop-filter: blur(4px);
-  font-size: 9px;
-  line-height: 1.4;
-  padding: 1px 6px;
-  border-top-left-radius: 4px;
-  color: hsl(var(--muted-foreground));
-}
-.leaflet-container .leaflet-control-attribution a {
-  color: hsl(var(--muted-foreground));
-  text-decoration: none;
-}
-.leaflet-container .leaflet-control-attribution a:hover {
-  text-decoration: underline;
-}
-/* Strip the default white box on our divIcon so only the SVG pin shows. */
-.abha-leaflet-pin {
-  background: none !important;
-  border: 0 !important;
 }
