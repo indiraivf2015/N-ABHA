@@ -7,6 +7,7 @@ import dynamic from "next/dynamic";
 const ChatbotWidget = dynamic(() => import("@/components/ChatbotWidget"), { ssr: false });
 import WhatsAppButton from "@/components/WhatsAppButton";
 import MobileActionBar from "@/components/MobileActionBar";
+import { BookConsultationProvider } from "@/components/BookConsultationProvider";
 
 export function SiteLayout({
   children,
@@ -16,17 +17,19 @@ export function SiteLayout({
   showWidgets?: boolean;
 }) {
   return (
-    <div className="min-h-screen bg-background">
-      <Navbar />
-      <main id="main-content" className="has-mobile-bar">{children}</main>
-      <Footer />
-      {showWidgets && (
-        <>
-          <ChatbotWidget />
-          <WhatsAppButton />
-          <MobileActionBar />
-        </>
-      )}
-    </div>
+    <BookConsultationProvider>
+      <div className="min-h-screen bg-background">
+        <Navbar />
+        <main id="main-content" className="has-mobile-bar">{children}</main>
+        <Footer />
+        {showWidgets && (
+          <>
+            <ChatbotWidget />
+            <WhatsAppButton />
+            <MobileActionBar />
+          </>
+        )}
+      </div>
+    </BookConsultationProvider>
   );
 }

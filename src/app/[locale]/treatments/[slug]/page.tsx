@@ -1,5 +1,4 @@
 import { notFound } from "next/navigation";
-import Link from "next/link";
 import { getTreatment, getTreatments } from "@/lib/content/loader";
 import { buildMetadata } from "@/lib/metadata";
 import { SiteLayout } from "@/components/layout/SiteLayout";
@@ -10,6 +9,7 @@ import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbSchema, organizationSchema } from "@/lib/schema";
 import { clinic } from "@/config/clinic";
+import BookConsultationLink from "@/components/BookConsultationLink";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -81,9 +81,9 @@ export default async function TreatmentPage({ params }: Props) {
           dateModified={frontmatter.dateModified}
         />
         <p className="mt-8">
-          <Link href="/contact" className="font-body text-sm font-semibold text-primary hover:underline">
+          <BookConsultationLink className="font-body text-sm font-semibold text-primary hover:underline">
             Book a free consultation →
-          </Link>
+          </BookConsultationLink>
         </p>
       </article>
     </SiteLayout>

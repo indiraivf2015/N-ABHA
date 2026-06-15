@@ -1,157 +1,177 @@
 "use client";
 
 import Image from "next/image";
-import { motion } from "framer-motion";
-import { ArrowRight, MessageCircle, Sparkles } from "lucide-react";
+import { ArrowRight, Calendar, MapPin, Stethoscope, Heart, ShieldCheck } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { Button } from "@/components/ui/button";
-import { useGeo } from "@/contexts/GeoContext";
-import IntentQuiz from "./IntentQuiz";
-
-const STAT_KEYS = ["pregnancies", "years", "centres", "rate"] as const;
+import HeroIntakeForm from "@/components/HeroIntakeForm";
+import { useBookConsultation } from "@/components/BookConsultationProvider";
+import heroImage from "@/assets/home-hero.png";
 
 const HeroSection = () => {
-  const t = useTranslations("hero");
-  const geo = useGeo();
-  const isTier1 = geo.tier === "tier1";
-
-  const subText = isTier1 ? t("subTextTier1") : t("subTextTier2");
+  const t = useTranslations("heroV4");
+  const { open: openBookDialog } = useBookConsultation();
 
   return (
-    <>
-      <section
-        id="hero"
-        className="relative overflow-hidden min-h-[calc(100vh-100px)] isolate"
-      >
-        {/* Full-bleed hero image */}
-        <Image
-          src="/hero-mother-baby.jpg"
-          alt="A mother lifting her baby in a moment of joy"
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover object-[78%_center] -z-10"
-        />
+    <section id="hero" className="relative bg-background overflow-hidden">
+      <div className="container py-6 sm:py-7 lg:py-6 xl:py-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-8 xl:gap-12 items-stretch">
+          <div className="relative order-2 lg:order-1 flex items-end justify-center min-h-[260px] sm:min-h-[360px] lg:min-h-[580px]">
+            <div
+              className="absolute left-[8%] right-[8%] bottom-6 lg:bottom-12 h-[60%] lg:h-[65%] rounded-[50%] pointer-events-none"
+              aria-hidden="true"
+              style={{
+                background:
+                  "radial-gradient(50% 50% at 50% 50%, rgba(224, 21, 111, 0.10) 0%, rgba(224, 21, 111, 0.04) 55%, transparent 80%)",
+                filter: "blur(10px)",
+              }}
+            />
 
-        {/* Readability gradients — keeps left side bright/clear, adds warm glow on right */}
-        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-white via-white/85 to-white/0" />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-primary-pale/40 via-transparent to-transparent" />
-
-        {/* Decorative soft pink blob behind text — adds brand warmth without hiding image */}
-        <div className="absolute top-1/4 -left-32 -z-10 w-[520px] h-[520px] bg-primary/10 rounded-full blur-3xl pointer-events-none" />
-
-        <div className="container relative flex items-center min-h-[calc(100vh-100px)] py-16 lg:py-20">
-          <div className="max-w-xl xl:max-w-2xl">
-            {/* Eyebrow trust pill */}
-            <motion.div
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5 }}
-              className="mb-5"
+            {/* Decorative dot grid — hidden below lg since on mobile/tablet
+                the image stacks under the text and the dots would orphan
+                themselves mid-page. */}
+            <svg
+              className="hidden lg:block absolute top-6 left-6 w-[76px] h-[76px] pointer-events-none"
+              viewBox="0 0 76 76"
+              fill="none"
+              aria-hidden="true"
             >
-              <span className="inline-flex items-center gap-1.5 bg-white/90 backdrop-blur text-primary px-3.5 py-1.5 rounded-pill font-body text-xs font-semibold shadow-soft border border-primary/10">
-                <Sparkles className="w-3.5 h-3.5" />
-                {t("stats.years.number")} of care · {t("stats.pregnancies.number")} {t("stats.pregnancies.label")}
-              </span>
-            </motion.div>
+              {Array.from({ length: 4 }).map((_, row) =>
+                Array.from({ length: 4 }).map((__, col) => (
+                  <circle
+                    key={`${row}-${col}`}
+                    cx={5 + col * 22}
+                    cy={5 + row * 22}
+                    r={2}
+                    className="fill-brand-pink"
+                    opacity={0.45}
+                  />
+                ))
+              )}
+            </svg>
 
-            <motion.h1
-              className="font-display text-4xl sm:text-5xl lg:text-[58px] xl:text-[64px] font-bold text-foreground leading-[1.05] mb-5"
-              initial={{ opacity: 0, y: 24 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-            >
-              {t("headingPre")}{" "}
-              <span className="text-primary">{t("headingHighlight")}</span>
-              <br />
-              {t("headingPost")}
-            </motion.h1>
+            <Image
+              src={heroImage}
+              alt={t("imageAlt")}
+              priority
+              fetchPriority="high"
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="relative object-contain object-bottom w-auto h-[280px] sm:h-[400px] md:h-[460px] lg:h-full lg:max-h-[600px] max-w-full mb-4 sm:mb-6 lg:mb-10"
+            />
 
-            <motion.p
-              className="font-body text-slate-text text-base sm:text-lg max-w-[520px] mb-8 leading-relaxed"
-              initial={{ opacity: 0, y: 24 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.2 }}
+            <div
+              className="hidden lg:flex absolute top-6 right-4 xl:right-6 items-center gap-3 bg-white rounded-2xl px-4 py-3 max-w-[180px] animate-fade-in-soft"
+              style={{
+                boxShadow:
+                  "0 18px 36px -14px rgba(15, 23, 42, 0.18), 0 4px 12px -6px rgba(15, 23, 42, 0.08)",
+                animationDelay: "200ms",
+              }}
             >
-              {t("bodyIntro")} {subText}
-            </motion.p>
+              <div className="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0 bg-brand-pink/10">
+                <Heart
+                  className="w-5 h-5 animate-heartbeat text-brand-pink fill-brand-pink"
+                  strokeWidth={2}
+                  aria-hidden="true"
+                />
+              </div>
+              <div className="flex flex-col leading-tight">
+                <span className="font-display text-[22px] font-bold tracking-tight text-foreground">
+                  30+
+                </span>
+                <span className="font-body text-[11px] text-foreground/65 leading-snug">
+                  Years of trust
+                  <br />
+                  in Kolkata
+                </span>
+              </div>
+            </div>
 
-            <motion.div
-              className="flex flex-wrap gap-3 mb-10"
-              initial={{ opacity: 0, y: 24 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.3 }}
+            <div
+              className="hidden lg:flex absolute bottom-6 left-2 xl:left-4 items-center gap-2.5 bg-white rounded-full pl-2 pr-4 py-2 animate-fade-in-soft"
+              style={{
+                boxShadow:
+                  "0 14px 28px -12px rgba(15, 23, 42, 0.16), 0 4px 10px -6px rgba(15, 23, 42, 0.08)",
+                animationDelay: "350ms",
+              }}
             >
-              <a href="#consult">
-                <Button
-                  size="lg"
-                  className="rounded-pill bg-primary text-primary-foreground hover:bg-primary-light font-body font-semibold text-base shadow-soft transition-all duration-300 hover:shadow-soft-lg active:scale-[0.98] px-8"
-                >
-                  {t("bookCta")} <ArrowRight className="w-4 h-4 ml-2" />
-                </Button>
-              </a>
-              <a
-                href="https://wa.me/919831095626"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <Button
-                  size="lg"
-                  variant="outline"
-                  className="rounded-pill font-body font-semibold text-base border-green-wa text-green-wa hover:bg-green-wa/10 px-6 bg-white/80 backdrop-blur"
-                >
-                  <MessageCircle className="w-5 h-5 mr-2" />
-                  {t("whatsAppCta")}
-                </Button>
-              </a>
-            </motion.div>
-
-            <motion.div
-              className="flex flex-wrap gap-x-6 gap-y-4 sm:gap-x-8"
-              initial={{ opacity: 0, y: 24 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.4 }}
-            >
-              {STAT_KEYS.map((key, i) => (
-                <motion.div
-                  key={key}
-                  className="text-left"
-                  initial={{ opacity: 0, y: 16 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.4, delay: 0.5 + i * 0.1 }}
-                >
-                  <p className="font-display text-2xl sm:text-3xl font-bold text-primary tabular-nums leading-none">
-                    {t(`stats.${key}.number`)}
-                  </p>
-                  <p className="font-body text-xs text-muted-foreground mt-1">
-                    {t(`stats.${key}.label`)}
-                  </p>
-                </motion.div>
-              ))}
-            </motion.div>
+              <div className="w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 bg-foreground/[0.08]">
+                <ShieldCheck
+                  className="w-4 h-4 text-foreground"
+                  strokeWidth={2.25}
+                  aria-hidden="true"
+                />
+              </div>
+              <div className="flex flex-col leading-tight">
+                <span className="font-body text-[11.5px] font-semibold uppercase tracking-[0.08em] text-foreground">
+                  NABH · FRCOG
+                </span>
+                <span className="font-body text-[10px] text-foreground/55 leading-snug">
+                  Accredited specialists
+                </span>
+              </div>
+            </div>
           </div>
 
-          {/* Floating glass IntentQuiz — only on xl+ where there's enough room */}
-          <motion.div
-            initial={{ opacity: 0, x: 40 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.6, delay: 0.5 }}
-            className="hidden xl:block absolute right-6 2xl:right-10 bottom-10 w-[400px] 2xl:w-[440px] z-10"
-          >
-            <div className="bg-white/85 backdrop-blur-md border border-white/60 rounded-3xl shadow-soft-lg p-1">
-              <IntentQuiz />
-            </div>
-          </motion.div>
-        </div>
-      </section>
+          <div className="order-1 lg:order-2 flex flex-col justify-center lg:pl-14 xl:pl-20">
+            <h1 className="font-display text-[28px] sm:text-[34px] md:text-[38px] lg:text-[42px] xl:text-[46px] leading-[1.1] tracking-[-0.02em] font-bold text-foreground">
+              {t("headline")}
+            </h1>
 
-      {/* IntentQuiz for screens that can't comfortably fit the floating card */}
-      <div className="xl:hidden bg-primary-pale px-6 py-10">
-        <div className="container max-w-2xl">
-          <IntentQuiz />
+            <p className="font-body text-[15px] sm:text-[16px] lg:text-[17px] leading-[1.55] text-foreground/65 mt-3 lg:mt-4 max-w-[480px]">
+              {t("tagline")}
+            </p>
+
+            <HeroIntakeForm />
+          </div>
         </div>
       </div>
-    </>
+
+      <div className="container pb-10 sm:pb-12 lg:pb-16 pt-4 sm:pt-6 lg:pt-8">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 sm:gap-3 lg:gap-4">
+          <button
+            type="button"
+            onClick={openBookDialog}
+            className="group w-full flex items-center justify-between gap-3 px-5 sm:px-5 lg:px-7 py-4 sm:py-5 lg:py-6 text-white transition-all hover:-translate-y-0.5 rounded-lg bg-gradient-to-br from-brand-pink to-brand-pink-deep text-left"
+            style={{
+              boxShadow: "0 10px 24px -10px rgba(224, 21, 111, 0.55), 0 2px 6px -2px rgba(224, 21, 111, 0.35)",
+            }}
+          >
+            <span className="flex items-center gap-3 sm:gap-3.5 min-w-0">
+              <Calendar className="w-5 h-5 lg:w-6 lg:h-6 flex-shrink-0" strokeWidth={1.75} aria-hidden="true" />
+              <span className="font-display text-[14px] sm:text-[14.5px] lg:text-[17px] font-semibold tracking-tight leading-tight text-left">
+                {t("ctas.book")}
+              </span>
+            </span>
+            <ArrowRight className="w-4 h-4 lg:w-5 lg:h-5 flex-shrink-0 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
+          </button>
+
+          <a
+            href="/en/doctors"
+            className="group flex items-center justify-between gap-3 px-5 sm:px-5 lg:px-7 py-4 sm:py-5 lg:py-6 bg-white border border-border hover:border-brand-pink/40 hover:bg-brand-pink/[0.03] transition-all hover:-translate-y-0.5 rounded-lg text-foreground"
+          >
+            <span className="flex items-center gap-3 sm:gap-3.5 min-w-0">
+              <Stethoscope className="w-5 h-5 lg:w-6 lg:h-6 flex-shrink-0 text-brand-pink" strokeWidth={1.75} aria-hidden="true" />
+              <span className="font-display text-[14px] sm:text-[14.5px] lg:text-[17px] font-semibold tracking-tight leading-tight text-left">
+                {t("ctas.findDoctor")}
+              </span>
+            </span>
+            <ArrowRight className="w-4 h-4 lg:w-5 lg:h-5 flex-shrink-0 group-hover:translate-x-1 transition-transform text-brand-pink" aria-hidden="true" />
+          </a>
+
+          <a
+            href="/en/treatments"
+            className="group flex items-center justify-between gap-3 px-5 sm:px-5 lg:px-7 py-4 sm:py-5 lg:py-6 bg-white border border-border hover:border-brand-pink/40 hover:bg-brand-pink/[0.03] transition-all hover:-translate-y-0.5 rounded-lg text-foreground"
+          >
+            <span className="flex items-center gap-3 sm:gap-3.5 min-w-0">
+              <MapPin className="w-5 h-5 lg:w-6 lg:h-6 flex-shrink-0 text-brand-pink" strokeWidth={1.75} aria-hidden="true" />
+              <span className="font-display text-[14px] sm:text-[14.5px] lg:text-[17px] font-semibold tracking-tight leading-tight text-left">
+                {t("ctas.exploreTreatments")}
+              </span>
+            </span>
+            <ArrowRight className="w-4 h-4 lg:w-5 lg:h-5 flex-shrink-0 group-hover:translate-x-1 transition-transform text-brand-pink" aria-hidden="true" />
+          </a>
+        </div>
+      </div>
+    </section>
   );
 };
 

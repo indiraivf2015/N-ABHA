@@ -95,7 +95,7 @@ const TreatmentsSection = () => {
             </div>
             <h3 className="font-display text-base font-bold text-foreground mb-2">{t(`items.${tr.key}.name`)}</h3>
             <p className="font-body text-sm text-muted-foreground leading-relaxed mb-3">{t(`items.${tr.key}.desc`)}</p>
-            <span className="inline-flex items-center gap-1 font-body text-sm font-semibold text-primary group-hover:text-primary-light transition-colors min-h-[44px]">
+            <span className="inline-flex items-center gap-1 font-body text-sm font-semibold text-primary group-hover:text-brand-pink transition-colors min-h-[44px]">
               {t("learnMore")} <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
             </span>
           </Link>
